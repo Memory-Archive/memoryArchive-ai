@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sentence-transformers
+qdrant-client>=1.10
+pymysql
+pytest
+httpx

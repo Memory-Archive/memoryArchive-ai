@@ -1,0 +1,12 @@
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env")
+
+    internal_api_key: str
+    qdrant_url: str = "http://localhost:6333"
+    collection_name: str = "memories"
+    embedding_model: str = "intfloat/multilingual-e5-small"
+    embedding_version: str = "e5-small-v1"
+
+settings = Settings()
