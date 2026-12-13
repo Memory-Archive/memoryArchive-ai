@@ -10,7 +10,7 @@ from app.services.document import build_document
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    vector_store.ensure_collection(embedder.dim())  # also loads the model at startup
+    vector_store.ensure_collection(embedder.dim())  
     yield
 
 
