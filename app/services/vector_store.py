@@ -6,7 +6,11 @@ from qdrant_client import QdrantClient, models
 from app.core.config import settings
 from app.schemas import MemoryIn, SearchIn, SearchHit
 
-client = QdrantClient(url=settings.qdrant_url)
+client = QdrantClient(
+    url=settings.qdrant_url,
+    api_key=settings.qdrant_api_key,
+    timeout=30
+)
 C = settings.collection_name
 
 
