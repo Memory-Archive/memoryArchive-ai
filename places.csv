@@ -1,0 +1,154 @@
+id,name,lat,lng,city,category,description,popularity
+1,Great Pyramid of Giza,29.9792,31.1342,Giza,landmark,"The largest of the three Giza pyramids, built for Pharaoh Khufu and the last surviving ancient wonder.",5
+2,Great Sphinx of Giza,29.9753,31.1376,Giza,landmark,Limestone statue with a lion's body and a pharaoh's head guarding the Giza plateau.,5
+3,Grand Egyptian Museum,29.9946,31.1196,Giza,museum,Huge new museum near the pyramids housing the full Tutankhamun collection and colossal statues.,5
+4,Egyptian Museum in Tahrir,30.0478,31.2336,Cairo - Downtown,museum,"Historic museum on Tahrir Square packed with pharaonic antiquities, mummies and royal treasures.",5
+5,National Museum of Egyptian Civilization,30.0081,31.248,Cairo - Fustat,museum,"Modern museum telling Egypt's story from prehistory to today, home of the Royal Mummies Hall.",4
+6,Khan el-Khalili,30.0477,31.2623,Cairo - Islamic Cairo,market,"Centuries-old bazaar of narrow alleys selling lamps, spices, silver, perfume and souvenirs.",5
+7,Al-Azhar Mosque,30.0457,31.2627,Cairo - Islamic Cairo,religious site,Fatimid-era mosque and one of the oldest continuously running universities in the world.,4
+8,Cairo Citadel,30.0299,31.2611,Cairo - Islamic Cairo,historical site,"Medieval Salah El-Din fortress on a hill with mosques, museums and wide views over Cairo.",5
+9,Mosque of Muhammad Ali,30.0287,31.2599,Cairo - Islamic Cairo,religious site,Ottoman-style alabaster mosque with domes and minarets crowning the Citadel.,5
+10,Al-Azhar Park,30.0406,31.2647,Cairo - Islamic Cairo,nature,"Landscaped hilltop park with gardens, fountains and sunset views of historic Cairo's minarets.",4
+11,Cairo Tower,30.0459,31.2243,Cairo - Zamalek,landmark,Lattice concrete tower on Gezira Island with a 360-degree observation deck over the Nile.,4
+12,The Hanging Church,30.0053,31.2302,Cairo - Coptic Cairo,religious site,"Coptic church built over a Roman gatehouse, famous for its icons and wooden ceiling.",4
+13,Coptic Museum,30.006,31.2305,Cairo - Coptic Cairo,museum,"Largest collection of Coptic Christian art, manuscripts and textiles in the world.",3
+14,Ben Ezra Synagogue,30.005,31.2311,Cairo - Coptic Cairo,religious site,Restored historic synagogue where the famous Cairo Geniza manuscripts were found.,3
+15,Mosque of Ibn Tulun,30.0287,31.2495,Cairo - Sayeda Zeinab,religious site,Vast 9th-century mosque with a spiral minaret and a calm open courtyard.,4
+16,Sultan Hassan Mosque,30.0322,31.2564,Cairo - Islamic Cairo,religious site,Monumental Mamluk mosque-madrasa with soaring walls and a huge marble courtyard.,4
+17,Al-Muizz Street,30.051,31.2617,Cairo - Islamic Cairo,historical site,"Pedestrian street lined with Fatimid and Mamluk mosques, palaces and old houses.",5
+18,Bab Zuweila,30.0429,31.2577,Cairo - Islamic Cairo,historical site,Medieval city gate with twin minarets you can climb for rooftop views of old Cairo.,3
+19,Step Pyramid of Djoser,29.8713,31.2165,Saqqara,historical site,"The oldest stone pyramid in Egypt, centrepiece of the Saqqara necropolis.",4
+20,Bent Pyramid,29.7903,31.2093,Dahshur,historical site,"Pyramid of Sneferu whose angle changes halfway up, in a quiet desert setting.",3
+21,Memphis Open-Air Museum,29.8496,31.255,Mit Rahina,museum,Remains of the ancient capital Memphis with a giant fallen statue of Ramses II.,3
+22,Baron Empain Palace,30.0866,31.3302,Cairo - Heliopolis,landmark,Hindu-temple-style early 20th-century mansion restored as a museum in Heliopolis.,4
+23,Manial Palace,30.0265,31.2296,Cairo - Manial,museum,"Prince Mohamed Ali's palace mixing Ottoman, Moorish and Persian styles inside lush gardens.",3
+24,Museum of Islamic Art,30.0444,31.2525,Cairo - Bab El Khalq,museum,"One of the richest Islamic art collections: ceramics, manuscripts, metalwork and woodwork.",3
+25,Abdeen Palace Museum,30.0432,31.2478,Cairo - Abdeen,museum,"Former royal palace with museums of weapons, silver and presidential gifts.",3
+26,Gayer-Anderson Museum,30.0283,31.2499,Cairo - Sayeda Zeinab,museum,Two joined Ottoman-era houses full of mashrabiya screens and antique collections.,3
+27,Wadi Degla Protectorate,29.96,31.33,Cairo - Maadi,nature,"Desert valley on Cairo's edge for hiking, cycling and fossil spotting.",3
+28,Cairo Opera House,30.0425,31.2245,Cairo - Zamalek,landmark,"Cultural complex for opera, ballet, Arabic music concerts and art galleries.",3
+29,Wekalet El Ghouri,30.0458,31.2588,Cairo - Islamic Cairo,landmark,Mamluk caravanserai famous for evening Tannoura Sufi whirling performances.,4
+30,Mosque of Amr ibn al-As,30.01,31.2333,Cairo - Fustat,religious site,"The first mosque built in Egypt and Africa, dating back to 642 AD.",3
+31,Nilometer on Roda Island,30.0072,31.2252,Cairo - Roda,historical site,Medieval stone well with a measuring column once used to gauge the Nile flood.,2
+32,El Fishawy Cafe,30.0475,31.2622,Cairo - Islamic Cairo,cafe,"Legendary centuries-old cafe in Khan el-Khalili with mirrors, mint tea and shisha.",5
+33,Cafe Riche,30.0471,31.238,Cairo - Downtown,cafe,"Historic downtown cafe since 1908, a hangout of writers, artists and revolutionaries.",4
+34,Groppi,30.0487,31.2408,Cairo - Downtown,cafe,Classic art-deco patisserie and tea room on Talaat Harb Square.,3
+35,Zahret El Bustan,30.0494,31.2403,Cairo - Downtown,cafe,"Old-school downtown ahwa with backgammon, tea and an artsy crowd.",3
+36,Simonds Zamalek,30.0617,31.2209,Cairo - Zamalek,cafe,Old Zamalek bakery and coffee bar serving espresso and croissants since the 1900s.,3
+37,Eish + Malh,30.0505,31.24,Cairo - Downtown,cafe,Cosy downtown cafe and Italian kitchen in a restored historic building.,3
+38,Bibliotheca Alexandrina,31.2089,29.9092,Alexandria,landmark,"Modern library and cultural centre honouring the ancient Library of Alexandria, with museums inside.",5
+39,Citadel of Qaitbay,31.214,29.8856,Alexandria,historical site,15th-century seafront fortress built on the site of the ancient Pharos lighthouse.,5
+40,Montaza Palace Gardens,31.2885,30.0158,Alexandria - Montaza,nature,"Royal palace grounds with gardens, palm trees and small beaches along the bay.",4
+41,Catacombs of Kom el Shoqafa,31.1784,29.893,Alexandria,historical site,"Underground Roman-era tombs mixing Egyptian, Greek and Roman art.",4
+42,Pompey's Pillar,31.1825,29.8964,Alexandria,historical site,Giant Roman granite column standing on the ruins of the Serapeum.,3
+43,Roman Amphitheatre of Kom el-Dikka,31.1945,29.904,Alexandria,historical site,"The only Roman amphitheatre found in Egypt, with marble seats and mosaics.",3
+44,Alexandria National Museum,31.201,29.9133,Alexandria,museum,Italian-style palace showing Alexandria's history from pharaonic to modern times.,3
+45,Royal Jewelry Museum,31.238,29.959,Alexandria - Zizinia,museum,Palace museum displaying the jewels and treasures of Egypt's royal family.,3
+46,Stanley Bridge,31.235,29.95,Alexandria - Stanley,landmark,"Iconic Corniche bridge with towers, best seen at night over Stanley Bay.",4
+47,Abu al-Abbas al-Mursi Mosque,31.2058,29.882,Alexandria - Anfoushi,religious site,Elegant white mosque near the harbour honouring a 13th-century Sufi saint.,3
+48,Mahmoud Said Museum,31.2496,29.9748,Alexandria - Gianaclis,museum,Villa of the pioneer Egyptian painter Mahmoud Said showing his work.,2
+49,Brazilian Coffee Stores,31.199,29.899,Alexandria,cafe,Historic Alexandria coffee roaster since 1929 serving strong coffee at the counter.,4
+50,Delices Patisserie,31.201,29.902,Alexandria,cafe,Greek-founded patisserie from 1922 with a sea-facing terrace on Saad Zaghloul Square.,4
+51,Trianon,31.2005,29.901,Alexandria,cafe,"Art-nouveau cafe from the 1930s near Ramleh station, loved by the poet Cavafy.",4
+52,Athineos,31.2015,29.9035,Alexandria,cafe,Greek cafe and patisserie from 1900 with old-world decor overlooking the Corniche.,3
+53,Sofianopoulo Coffee Store,31.198,29.8995,Alexandria,cafe,Vintage coffee shop famous for freshly roasted beans and its old wooden interior.,3
+54,Mamoura Beach,31.288,30.023,Alexandria - Mamoura,beach,Popular sandy family beach next to Montaza with umbrellas and calm water.,3
+55,Stanley Beach,31.2345,29.9495,Alexandria - Stanley,beach,Small city beach with colourful cabins below Stanley Bridge.,3
+56,Rosetta Old Houses,31.4044,30.4164,Rashid,historical site,Ottoman-era brick houses in the town where the Rosetta Stone was found.,2
+57,Tanis,30.977,31.88,San el-Hagar,historical site,Ruins of a Delta capital with fallen obelisks and royal tombs.,2
+58,Deir Anba Bishoy,30.319,30.317,Wadi El Natrun,religious site,"One of the ancient desert monasteries of Wadi El Natrun, still home to monks.",2
+59,Port Said Lighthouse,31.26,32.305,Port Said,landmark,"One of the first reinforced-concrete lighthouses, standing at the Suez Canal entrance.",2
+60,Suez Canal Authority Building,31.257,32.307,Port Said,landmark,"Green-domed colonial building on the canal front, a symbol of Port Said.",2
+61,El Alamein War Museum,30.836,28.946,El Alamein,museum,Museum of the WWII North Africa campaign with tanks and weapons on display.,3
+62,El Alamein War Cemetery,30.838,28.95,El Alamein,historical site,Commonwealth cemetery for soldiers who fell in the Battles of El Alamein.,2
+63,Marina El Alamein Beach,30.825,28.98,North Coast - Marina,beach,"Summer resort beach with white sand, turquoise water and lively nightlife.",4
+64,Sidi Abdel Rahman Beach,30.964,28.74,North Coast,beach,Wide bay of powder-white sand and very clear turquoise Mediterranean water.,4
+65,Ras El Hekma Beach,31.216,27.866,North Coast - Ras El Hekma,beach,Quiet headland beaches with crystal-clear water and white sand.,3
+66,Agiba Beach,31.402,27.02,Marsa Matrouh,beach,Small cove beach beneath cliffs with very clear turquoise water.,4
+67,Cleopatra Beach,31.38,27.12,Marsa Matrouh,beach,Rocky beach with the natural pool known as Cleopatra's Bath.,3
+68,Rommel Museum,31.358,27.242,Marsa Matrouh,museum,"Cave where Rommel planned his WWII campaigns, now a small museum.",2
+69,Blue Hole,28.5719,34.5373,Dahab,dive site,World-famous deep sinkhole on the reef for snorkelling and freediving.,5
+70,Lighthouse Reef,28.5005,34.5185,Dahab,dive site,Easy shore dive and snorkel spot along the Dahab promenade.,3
+71,Dahab Lagoon,28.472,34.492,Dahab,beach,"Shallow sandy lagoon, a top spot for windsurfing and kitesurfing.",4
+72,Eel Garden,28.513,34.517,Dahab,beach,Relaxed beach and reef with garden eels in the sandy shallows.,3
+73,Ras Abu Galum,28.617,34.552,Dahab,nature,"Protected Bedouin coastline reached on foot, camel or boat, with reefs and huts.",4
+74,Ralph's German Bakery,28.496,34.517,Dahab,cafe,"Beloved Dahab bakery-cafe for coffee, pastries and breakfast by the sea.",3
+75,Ras Mohammed National Park,27.733,34.254,Sharm El Sheikh,nature,"Marine park at Sinai's tip with world-class reefs, mangroves and beaches.",5
+76,Naama Bay,27.914,34.33,Sharm El Sheikh,beach,"Sheltered bay with a sandy beach, promenade, cafes and dive centres.",4
+77,Shark's Bay,27.965,34.417,Sharm El Sheikh,beach,Beach with a reef drop-off right from the shore for snorkelling.,3
+78,Sharm Old Market,27.864,34.293,Sharm El Sheikh,market,"Old town souq with spices, lanterns, shisha cafes and seafood restaurants.",3
+79,Al Sahaba Mosque,27.862,34.294,Sharm El Sheikh,religious site,Ottoman-inspired mosque lit up at night in Sharm's old market.,3
+80,Mount Sinai,28.5394,33.975,Saint Catherine,nature,Sacred mountain climbed at night for a famous sunrise over the Sinai peaks.,5
+81,Saint Catherine's Monastery,28.5559,33.976,Saint Catherine,religious site,6th-century Orthodox monastery at the foot of Mount Sinai with a famous library.,4
+82,Coloured Canyon,29.09,34.44,Nuweiba,nature,"Narrow canyon with red, yellow and purple sandstone walls for hiking.",4
+83,Nuweiba Beach,29.033,34.665,Nuweiba,beach,Quiet Gulf of Aqaba beach with Bedouin camps and views of Saudi mountains.,3
+84,Ras Shitan,29.16,34.7,Nuweiba,beach,Laid-back beach of bamboo huts and camps with good snorkelling reefs.,3
+85,Pharaoh's Island,29.464,34.855,Taba,historical site,Small island in the Gulf of Aqaba topped by Salah El-Din's crusader-era citadel.,3
+86,Fjord Bay,29.425,34.838,Taba,beach,"Small hidden bay framed by mountains, excellent for snorkelling.",3
+87,Hammam Musa,28.256,33.627,El Tor,nature,Natural hot spring pools near El Tor said to be bathed in by Moses.,2
+88,Ras Sudr Beach,29.59,32.71,Ras Sudr,beach,Windy beach on the Gulf of Suez known for kitesurfing.,3
+89,Ain Sokhna Beach,29.6,32.34,Ain Sokhna,beach,"Red Sea beach closest to Cairo, popular for weekend escapes.",4
+90,Hurghada Marina,27.228,33.846,Hurghada,landmark,"Waterfront promenade with yachts, cafes and restaurants.",3
+91,Giftun Island,27.2,33.95,Hurghada,beach,"Protected island with white beaches and coral reefs, reached by boat.",4
+92,Mahmya Beach,27.195,33.964,Hurghada,beach,Eco beach on Giftun Island with shallow turquoise water and shade huts.,4
+93,Abu Tig Marina,27.404,33.679,El Gouna,landmark,El Gouna's Italian-style marina with restaurants and bars along the canals.,3
+94,Mangroovy Beach,27.419,33.672,El Gouna,beach,Kitesurfing beach with steady wind and a chilled beach bar.,3
+95,Sahl Hasheesh Sunken City,27.038,33.884,Sahl Hasheesh,dive site,Snorkelling site with submerged ruins of an unfinished resort.,2
+96,Soma Bay Beach,26.851,33.985,Soma Bay,beach,"Peninsula beach with reefs, kitesurfing and golf resorts.",3
+97,El Quseir Fortress,26.106,34.279,El Quseir,historical site,Ottoman fortress in an old Red Sea port town on the pilgrim route.,2
+98,Abu Dabbab Bay,25.336,34.737,Marsa Alam,beach,Sandy bay where you can snorkel with sea turtles and sometimes a dugong.,4
+99,Sharm El Luli,24.616,35.11,Marsa Alam - Wadi El Gemal,beach,Postcard lagoon of white sand and turquoise water inside a national park.,4
+100,Wadi El Gemal National Park,24.68,35.08,Marsa Alam,nature,"Desert-and-sea protected area with gazelles, mangroves and Bedouin culture.",3
+101,Monastery of Saint Anthony,28.924,32.348,Red Sea Mountains,religious site,"One of the world's oldest monasteries, set below desert cliffs.",2
+102,Wadi El Rayan Waterfalls,29.196,30.406,Fayoum,nature,"Small desert waterfalls between two lakes, Egypt's only natural waterfall.",4
+103,Wadi Al-Hitan,29.27,30.044,Fayoum,nature,UNESCO 'Valley of the Whales' with fossil skeletons of ancient whales in the desert.,4
+104,Lake Qarun,29.47,30.6,Fayoum,nature,Ancient salt lake for birdwatching and sunset views.,3
+105,Tunis Village,29.41,30.57,Fayoum,landmark,Village of pottery workshops and mud-brick houses overlooking Lake Qarun.,4
+106,Magic Lake,29.15,30.375,Fayoum,nature,Desert lake surrounded by dunes whose colour changes through the day; sandboarding nearby.,3
+107,Fayoum Oasis,29.3084,30.8428,Fayoum,oasis,"Fertile oasis basin near Cairo with water wheels, villages and lakes.",3
+108,Shali Fortress,29.203,25.519,Siwa,oasis,Ruins of a mud-brick kershef fortress town in the heart of Siwa Oasis.,4
+109,Cleopatra's Spring,29.198,25.547,Siwa,oasis,Round natural spring pool among palm groves where visitors swim.,4
+110,Temple of the Oracle of Amun,29.2,25.545,Siwa,historical site,Hilltop temple where Alexander the Great consulted the oracle.,3
+111,Siwa Salt Lakes,29.23,25.43,Siwa,oasis,"Turquoise salt pools where you float effortlessly, surrounded by white salt.",5
+112,Mountain of the Dead,29.214,25.526,Siwa,historical site,Hill honeycombed with painted ancient tombs overlooking the oasis.,3
+113,Great Sand Sea Dunes,29.15,25.4,Siwa,nature,"Massive desert dunes for 4x4 safaris, sandboarding and hot springs.",4
+114,Fatnas Island,29.204,25.485,Siwa,oasis,Palm-fringed spot by a salt lake known for Siwa's best sunsets.,3
+115,Abdu Restaurant,29.203,25.5195,Siwa,cafe,"Long-running Siwa cafe and diner in the main square, a traveller meeting point.",2
+116,Bahariya Oasis,28.35,28.863,Bahariya,oasis,"Oasis of springs and palm gardens, the gateway to the Black and White Deserts.",3
+117,Black Desert,28.25,28.92,Bahariya,nature,Desert of volcanic hills dusted with black stones.,3
+118,White Desert National Park,27.35,28.16,Farafra,nature,Surreal chalk rock formations; famous for overnight camping under the stars.,5
+119,Crystal Mountain,27.66,28.43,Farafra,nature,Ridge of quartz crystals sparkling in the sun between Bahariya and Farafra.,2
+120,Farafra Oasis,27.058,27.97,Farafra,oasis,"Remote, quiet oasis with hot springs and traditional villages.",2
+121,Al-Qasr Old Town,25.696,28.884,Dakhla,oasis,Medieval mud-brick Islamic town with carved wooden lintels in Dakhla Oasis.,3
+122,Kharga Oasis,25.44,30.55,Kharga,oasis,"Largest Western Desert oasis, with Roman forts along old caravan routes.",2
+123,Temple of Hibis,25.47,30.55,Kharga,historical site,Well-preserved Persian-era temple to Amun in Kharga Oasis.,2
+124,Bagawat Necropolis,25.49,30.553,Kharga,historical site,One of the oldest Christian cemeteries with painted mud-brick chapels.,2
+125,Tell el-Amarna,27.645,30.896,Minya,historical site,Remains of Akhenaten's short-lived capital and its rock tombs.,2
+126,Beni Hasan Tombs,27.933,30.88,Minya,historical site,Middle Kingdom rock-cut tombs with lively painted wrestling scenes.,2
+127,Tuna el-Gebel,27.77,30.74,Minya,historical site,Necropolis with catacombs of mummified ibises and baboons.,2
+128,Abydos Temple of Seti I,26.185,31.919,Sohag,historical site,Temple with some of the finest reliefs in Egypt and the Abydos King List.,3
+129,Dendera Temple,26.1418,32.6703,Qena,historical site,Temple of Hathor with vivid painted ceilings and the Dendera zodiac.,4
+130,Karnak Temple,25.7188,32.6573,Luxor,historical site,Vast temple complex with the Great Hypostyle Hall's forest of giant columns.,5
+131,Luxor Temple,25.6995,32.6391,Luxor,historical site,Riverside temple beautifully lit at night in the centre of Luxor.,5
+132,Valley of the Kings,25.7402,32.6014,Luxor - West Bank,historical site,"Royal burial valley with painted tombs, including Tutankhamun's.",5
+133,Temple of Hatshepsut,25.738,32.6065,Luxor - West Bank,historical site,Terraced mortuary temple of the female pharaoh at Deir el-Bahari.,5
+134,Colossi of Memnon,25.7206,32.6105,Luxor - West Bank,historical site,Two huge seated statues of Amenhotep III guarding the West Bank.,4
+135,Medinet Habu,25.7195,32.6006,Luxor - West Bank,historical site,"Temple of Ramses III with deep, colourful carved reliefs.",3
+136,Valley of the Queens,25.728,32.593,Luxor - West Bank,historical site,"Burial site of royal wives and children, including Nefertari's tomb.",3
+137,Luxor Museum,25.7076,32.644,Luxor,museum,"Small, beautifully displayed museum of Theban statues and treasures.",4
+138,Mummification Museum,25.701,32.64,Luxor,museum,Museum explaining ancient mummification on the Luxor Corniche.,3
+139,Avenue of Sphinxes,25.709,32.645,Luxor,landmark,Restored sphinx-lined processional road linking Karnak and Luxor temples.,4
+140,Edfu Temple,24.978,32.873,Edfu,historical site,"Best-preserved temple in Egypt, dedicated to the falcon god Horus.",4
+141,Kom Ombo Temple,24.452,32.928,Kom Ombo,historical site,Double temple on the Nile with a crocodile museum next door.,4
+142,Philae Temple,24.0254,32.8844,Aswan,historical site,"Island temple of Isis reached by boat, with a night sound-and-light show.",5
+143,Abu Simbel,22.3372,31.6258,Abu Simbel,historical site,"Ramses II's giant rock-cut temples, relocated to save them from Lake Nasser.",5
+144,Aswan High Dam,23.97,32.878,Aswan,landmark,"Massive dam that created Lake Nasser, with views over the lake.",3
+145,Unfinished Obelisk,24.077,32.896,Aswan,historical site,Giant obelisk abandoned in an ancient granite quarry.,3
+146,Nubian Museum,24.079,32.888,Aswan,museum,Award-winning museum of Nubian history and culture.,4
+147,Gharb Soheil Nubian Village,24.144,32.87,Aswan,landmark,Colourful Nubian village on the Nile with painted houses and guesthouses.,5
+148,Elephantine Island,24.087,32.887,Aswan,historical site,Nile island with Nubian villages and ancient temple ruins.,3
+149,Aswan Botanical Garden,24.094,32.884,Aswan,nature,Kitchener's Island garden of tropical plants reached by felucca.,3
+150,Tombs of the Nobles,24.099,32.889,Aswan - West Bank,historical site,Rock tombs in the hills above the Nile with great sunset views.,3
+151,Monastery of Saint Simeon,24.095,32.88,Aswan - West Bank,religious site,Ruined 7th-century fortress-like monastery in the desert.,2
+152,Aswan Souq,24.09,32.899,Aswan,market,"Lively market street for spices, hibiscus, baskets and Nubian crafts.",3
+153,Old Cataract Terrace,24.082,32.888,Aswan,cafe,Historic hotel terrace famous for afternoon tea above the Nile cataract.,4
