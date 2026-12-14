@@ -11,8 +11,8 @@ from app.main import app
 from app.services.recommender import DATA_PATH
 
 PLACES = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-BY_NAME = {p["name"]: p["id"] for p in PLACES}
-CATEGORY = {p["id"]: p["category"] for p in PLACES}
+BY_NAME = {p["name"]: str(p["id"]) for p in PLACES}
+CATEGORY = {str(p["id"]): p["category"] for p in PLACES}
 H = {"x-internal-key": settings.internal_api_key}
 URL = "/ai/places/recommend"
 
@@ -87,7 +87,10 @@ def test_user_added_place_not_in_catalog(client):
 @pytest.mark.parametrize("bad, field", [
     ({"limit": 0}, "limit"),
     ({"limit": 500}, "limit"),
-    ({"savedPlaces": [{"placeId": "abc"}]}, "savedPlaces.0.placeId"),
+    ({"savedPlaces": [{"placeId": ""}]}, "savedPlaces.0.placeId"),
+    ({"lat": 30.0}, "body"),
+    ({"radiusKm": 10}, "body"),
+    ({"lat": 95, "lng": 31}, "lat"),
     ({"savedPlaces": [{"placeId": 1, "status": "maybe"}]}, "savedPlaces.0.status"),
     ({"ratings": [{"placeId": 1, "rating": 7}]}, "ratings.0.rating"),
     ({"ratings": [{"placeId": 1, "rating": 3}, {"placeId": 1, "rating": 4}]}, "body"),
@@ -105,3 +108,18 @@ def test_bad_input_is_clear_422(client, bad, field):
 def test_missing_or_wrong_key_is_401(client, headers):
     # 401 even when the body is also invalid: the key is checked first
     assert client.post(URL, headers=headers, json={"limit": 999}).status_code == 401
+
+
+def test_location_adds_distance_and_radius_filters(client):
+    b = body(["Cafe Riche", "Groppi"], limit=5, lat=30.0444, lng=31.2357, radiusKm=10)
+    out = post(client, b).json()
+    assert out and all(set(x) == {"placeId", "score", "reason", "distanceKm"} for x in out)
+    assert all(x["distanceKm"] <= 10 for x in out)
+
+
+def test_uuid_and_int_place_ids_accepted(client):
+    b = {"savedPlaces": [{"placeId": int(BY_NAME["Naama Bay"])},
+                         {"placeId": "3f2a9c1e-5b7d-4e8a-9c21-7d4e5f6a8b90", "category": "beach"}], "limit": 3}
+    r = post(client, b)
+    assert r.status_code == 200
+    assert all(isinstance(x["placeId"], str) for x in r.json())

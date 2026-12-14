@@ -1,7 +1,12 @@
 """Place recommendations (DAW-99 part A, served by POST /ai/places/recommend).
 
-    Recommender(places, embedder="tfidf").recommend(saved_places, ratings=None, limit=10)
-        -> [ {"placeId": int, "score": float, "reason": str}, ... ]
+    Recommender(places, embedder="tfidf").recommend(saved_places, ratings=None, limit=10,
+                                                    lat=None, lng=None, radius_km=None)
+        -> [ {"placeId": str, "score": float, "reason": str, "distanceKm": float?}, ... ]
+
+Place ids are strings. Catalog places use their catalog id ("12"); the backend stores it in
+places.provider_place_id (provider = "curated"). Places users added themselves use the
+backend's own id (a UUID) and send their text so they still shape the profile.
 
 saved_places: the user's saved places. Each item is either
     - a place id (int)                              -> treated as "visited"
@@ -33,6 +38,10 @@ How it scores
 4. Saved and already-rated places are never suggested.
 5. Reason = the liked place most similar to the candidate ("Because you visited Dahab Lagoon").
 6. Nothing usable to build a profile from -> most popular places (popularity column).
+7. Optional location (lat, lng): every result gets distanceKm; with radius_km, places
+   farther than radius_km are never suggested (popular fallback included).
+8. User-added places written in Arabic: known Arabic category and city words get their
+   English catalog term added before embedding, so TF-IDF can still match them.
 """
 from __future__ import annotations
 
@@ -54,6 +63,70 @@ SBERT_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 MSBERT_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
 Encoder = Callable[[list[str]], np.ndarray]
+
+
+# --------------------------------------------------------------------------
+# Arabic hints for user-added places (the catalog itself is English)
+# --------------------------------------------------------------------------
+_AR_CATEGORY = {
+    "beach": ["شاطئ", "شاطيء", "بلاج", "بحر"],
+    "restaurant": ["مطعم", "مطاعم", "اكل", "مشويات", "كشري", "فول"],
+    "cafe": ["كافيه", "كافيتريا", "مقهي", "قهوه", "كوفي"],
+    "dessert": ["حلويات", "حلواني", "ايس كريم", "جيلاتي", "كيك"],
+    "park": ["حديقه", "جنينه", "منتزه", "بارك"],
+    "mall": ["مول", "مركز تسوق"],
+    "entertainment": ["ترفيه", "ملاهي", "سينما", "مسرح"],
+    "landmark": ["معلم", "برج"],
+    "museum": ["متحف"],
+    "historical site": ["اثار", "اثري", "معبد", "هرم", "قلعه"],
+    "religious site": ["مسجد", "جامع", "كنيسه", "دير"],
+    "nature": ["طبيعه", "محميه", "جبل", "صحراء"],
+    "market": ["سوق", "خان"],
+    "oasis": ["واحه"],
+    "dive site": ["غطس", "غوص"],
+}
+_AR_CITY = {
+    "Cairo": ["القاهره", "مصر الجديده", "المعادي", "الزمالك", "وسط البلد", "التجمع", "مدينه نصر"],
+    "Giza": ["الجيزه", "الشيخ زايد", "اكتوبر", "الهرم", "المهندسين", "الدقي"],
+    "Alexandria": ["الاسكندريه", "اسكندريه", "العجمي", "المنتزه", "سيدي بشر", "ستانلي"],
+    "North Coast": ["الساحل الشمالي", "الساحل", "العلمين"],
+    "Dahab": ["دهب"],
+    "Sharm El Sheikh": ["شرم الشيخ", "شرم"],
+    "Hurghada": ["الغردقه"],
+    "Luxor": ["الاقصر"],
+    "Aswan": ["اسوان"],
+    "Siwa": ["سيوه"],
+    "Fayoum": ["الفيوم"],
+    "Marsa Alam": ["مرسي علم"],
+}
+
+
+def _ar_norm(text: str) -> str:
+    """Unify common Arabic spelling variants so keywords match."""
+    for a, b in (("أ", "ا"), ("إ", "ا"), ("آ", "ا"), ("ة", "ه"), ("ى", "ي"), ("ـ", "")):
+        text = text.replace(a, b)
+    return text
+
+
+def _with_english_hints(item: dict) -> dict:
+    """Add English category/city terms for Arabic words in a user-added place."""
+    text = _ar_norm(" ".join(str(item.get(k) or "") for k in ("category", "city", "name", "description")))
+    cats = [en for en, words in _AR_CATEGORY.items() if any(w in text for w in words)]
+    cities = [en for en, words in _AR_CITY.items() if any(w in text for w in words)]
+    if not cats and not cities:
+        return item
+    return {
+        **item,
+        "category": " ".join([str(item.get("category") or ""), *cats]).strip(),
+        "city": " ".join([str(item.get("city") or ""), *cities]).strip(),
+    }
+
+
+def _distance_km(lat: float, lng: float, lats: np.ndarray, lngs: np.ndarray) -> np.ndarray:
+    """Great-circle distance (haversine) from one point to many, in km."""
+    p1, p2 = np.radians(lat), np.radians(lats)
+    a = np.sin((p2 - p1) / 2) ** 2 + np.cos(p1) * np.cos(p2) * np.sin(np.radians(lngs - lng) / 2) ** 2
+    return 6371.0 * 2 * np.arcsin(np.sqrt(np.clip(a, 0, 1)))
 
 
 # --------------------------------------------------------------------------
@@ -121,7 +194,7 @@ def _embed(texts: list[str], embedder: str) -> tuple[np.ndarray, Encoder, str]:
 # --------------------------------------------------------------------------
 @dataclass
 class _Item:
-    pid: int
+    pid: str
     status: str            # visited | want_to_visit | rated
     name: str
     vec: np.ndarray
@@ -135,14 +208,14 @@ def _norm_status(s) -> str:
     return s if s in ("visited", "want_to_visit") else "visited"
 
 
-def _norm_ratings(ratings) -> dict[int, int]:
+def _norm_ratings(ratings) -> dict[str, int]:
     if not ratings:
         return {}
     if isinstance(ratings, dict):
         pairs = ratings.items()
     else:
         pairs = [(r["placeId"], r["rating"]) for r in ratings]
-    return {int(k): int(v) for k, v in pairs}
+    return {str(k): int(v) for k, v in pairs}
 
 
 # --------------------------------------------------------------------------
@@ -151,10 +224,12 @@ def _norm_ratings(ratings) -> dict[int, int]:
 class Recommender:
     def __init__(self, places: list[dict], embedder: str = "tfidf"):
         self.places = places
-        self.ids = [int(p["id"]) for p in places]
+        self.ids = [str(p["id"]) for p in places]
         self.index = {pid: i for i, pid in enumerate(self.ids)}
         self.vectors, self._encode, self.backend = _embed([_place_text(p) for p in places], embedder)
         self.popularity = np.array([float(p.get("popularity", 0) or 0) for p in places])
+        self.lats = np.array([float(p.get("lat", 0) or 0) for p in places])
+        self.lngs = np.array([float(p.get("lng", 0) or 0) for p in places])
 
     @classmethod
     def from_json(cls, path: Path | str = DATA_PATH, embedder: str = "tfidf") -> "Recommender":
@@ -166,39 +241,56 @@ class Recommender:
         out = []
         for item in saved_places or []:
             if isinstance(item, dict):
-                pid = int(item.get("placeId", item.get("id")))
+                pid = str(item.get("placeId", item.get("id")))
                 status = _norm_status(item.get("status"))
             else:
-                pid, status, item = int(item), "visited", {}
+                pid, status, item = str(item), "visited", {}
             if pid in self.index:
                 i = self.index[pid]
                 out.append(_Item(pid, status, self.places[i]["name"], self.vectors[i]))
             elif item.get("category") or item.get("description"):
-                vec = self._encode([_place_text(item)])[0]
+                vec = self._encode([_place_text(_with_english_hints(item))])[0]
                 if np.linalg.norm(vec) > 0:
                     out.append(_Item(pid, status, item.get("name") or "a place you saved", vec))
             # else: unknown id with no text -> nothing to learn from, ignored
         return out
 
-    def popular(self, exclude: set[int], limit: int) -> list[dict]:
+    def _distances(self, lat, lng) -> np.ndarray | None:
+        if lat is None or lng is None:
+            return None
+        return _distance_km(float(lat), float(lng), self.lats, self.lngs)
+
+    @staticmethod
+    def _too_far(dist: np.ndarray | None, i: int, radius_km) -> bool:
+        return dist is not None and radius_km is not None and dist[i] > float(radius_km)
+
+    @staticmethod
+    def _with_distance(row: dict, dist: np.ndarray | None, i: int) -> dict:
+        if dist is not None:
+            row["distanceKm"] = round(float(dist[i]), 1)
+        return row
+
+    def popular(self, exclude: set[str], limit: int, lat=None, lng=None, radius_km=None) -> list[dict]:
+        dist = self._distances(lat, lng)
         order = np.argsort(-self.popularity, kind="stable")
         out = []
         for i in order:
+            if len(out) >= limit:
+                break
             pid = self.ids[i]
-            if pid in exclude:
+            if pid in exclude or self._too_far(dist, i, radius_km):
                 continue
             p = self.places[i]
-            out.append({
+            out.append(self._with_distance({
                 "placeId": pid,
                 "score": round(float(self.popularity[i]) / 5.0, 4),
                 "reason": f"Popular with visitors in {p['city'].split(' - ')[0]}",
-            })
-            if len(out) >= limit:
-                break
+            }, dist, i))
         return out
 
     # -- main entry --------------------------------------------------------
-    def recommend(self, saved_places, ratings=None, limit: int = 10) -> list[dict]:
+    def recommend(self, saved_places, ratings=None, limit: int = 10,
+                  lat=None, lng=None, radius_km=None) -> list[dict]:
         limit = max(0, int(limit))
         ratings = _norm_ratings(ratings)
         items = self._saved_items(saved_places)
@@ -210,7 +302,7 @@ class Recommender:
         for it in items:
             it.rating = ratings.get(it.pid)
 
-        exclude = {int(p.get("placeId", p.get("id"))) if isinstance(p, dict) else int(p)
+        exclude = {str(p.get("placeId", p.get("id"))) if isinstance(p, dict) else str(p)
                    for p in (saved_places or [])} | set(ratings)
 
         liked, weights, disliked = [], [], []
@@ -224,7 +316,7 @@ class Recommender:
                 weights.append(STATUS_WEIGHT[it.status] * RATING_MULT.get(it.rating, 1.0))
 
         if not liked or limit == 0:
-            return self.popular(exclude, limit)
+            return self.popular(exclude, limit, lat, lng, radius_km)
 
         liked_vecs = np.vstack([it.vec for it in liked])
         profile = np.average(liked_vecs, axis=0, weights=weights)
@@ -243,19 +335,20 @@ class Recommender:
         # Tiny popularity tie-breaker so equal-similarity items prefer well-known places.
         scores += 0.01 * self.popularity / 5.0
 
+        dist = self._distances(lat, lng)
         results = []
         for i in np.argsort(-scores, kind="stable"):
+            if len(results) >= limit:
+                break
             pid = self.ids[i]
-            if pid in exclude:
+            if pid in exclude or self._too_far(dist, i, radius_km):
                 continue
             anchor = liked[int(np.argmax(sim_to_liked[i]))]
-            results.append({
+            results.append(self._with_distance({
                 "placeId": pid,
                 "score": round(float(scores[i]), 4),
                 "reason": self._reason(anchor),
-            })
-            if len(results) >= limit:
-                break
+            }, dist, i))
         return results
 
     @staticmethod

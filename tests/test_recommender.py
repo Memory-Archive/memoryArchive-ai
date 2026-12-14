@@ -6,8 +6,10 @@ import pytest
 from app.services.recommender import DATA_PATH, Recommender
 
 PLACES = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-BY_NAME = {p["name"]: p["id"] for p in PLACES}
-CATEGORY = {p["id"]: p["category"] for p in PLACES}
+# Place ids are strings in the recommender's input and output ("12").
+BY_NAME = {p["name"]: str(p["id"]) for p in PLACES}
+CATEGORY = {str(p["id"]): p["category"] for p in PLACES}
+CITY = {str(p["id"]): p["city"] for p in PLACES}
 REQUIRED = {"id", "name", "lat", "lng", "city", "category", "description"}
 
 
@@ -77,7 +79,7 @@ def test_scores_sorted_and_limit(rec):
 def test_cold_start_returns_popular(rec):
     out = rec.recommend([], limit=5)
     assert len(out) == 5
-    pops = {p["id"]: p["popularity"] for p in PLACES}
+    pops = {str(p["id"]): p["popularity"] for p in PLACES}
     assert all(pops[r["placeId"]] == 5 for r in out)
     assert all(r["reason"] for r in out)
 
@@ -116,3 +118,71 @@ def test_visited_outweighs_want_to_visit(rec):
 def test_accepts_plain_ids_and_string_rating_keys(rec):
     out = rec.recommend(ids("Blue Hole"), ratings={str(BY_NAME["Blue Hole"]): "5"}, limit=3)
     assert out and out[0]["reason"] == "Because you loved Blue Hole"
+
+
+# ---------------- ids are strings (match places.provider_place_id) ----------------
+def test_ids_are_strings_and_int_input_still_works(rec):
+    as_int = rec.recommend([int(BY_NAME["Naama Bay"])], ratings={int(BY_NAME["Naama Bay"]): 5}, limit=3)
+    as_str = rec.recommend([BY_NAME["Naama Bay"]], ratings={BY_NAME["Naama Bay"]: 5}, limit=3)
+    assert as_int == as_str
+    assert all(isinstance(r["placeId"], str) for r in as_str)
+
+
+def test_uuid_ids_for_user_added_places(rec):
+    uuid = "3f2a9c1e-5b7d-4e8a-9c21-7d4e5f6a8b90"
+    saved = [{"placeId": uuid, "status": "visited", "name": "Our beach hut", "category": "beach",
+              "city": "Alexandria - Agami", "description": "Quiet sandy beach"}]
+    out = rec.recommend(saved, limit=5)
+    assert uuid not in {r["placeId"] for r in out}
+    assert sum(CATEGORY[r["placeId"]] == "beach" for r in out) >= 3
+
+
+# ---------------- location ----------------
+CAIRO_DOWNTOWN = (30.0444, 31.2357)
+
+
+def test_radius_keeps_results_near_the_user(rec):
+    lat, lng = CAIRO_DOWNTOWN
+    beaches = ids("Dahab Lagoon", "Naama Bay")
+    out = rec.recommend(beaches, limit=10, lat=lat, lng=lng, radius_km=25)
+    assert out
+    assert all(r["distanceKm"] <= 25 for r in out)
+    assert all(CITY[r["placeId"]].startswith(("Cairo", "Giza")) for r in out)
+
+
+def test_location_without_radius_only_adds_distance(rec):
+    lat, lng = CAIRO_DOWNTOWN
+    plain = rec.recommend(ids("Dahab Lagoon"), limit=5)
+    located = rec.recommend(ids("Dahab Lagoon"), limit=5, lat=lat, lng=lng)
+    assert [r["placeId"] for r in plain] == [r["placeId"] for r in located]
+    assert all(r["distanceKm"] > 80 for r in located)           # the nearest beaches are well outside Cairo
+    assert all("distanceKm" not in r for r in plain)
+
+
+def test_popular_fallback_respects_radius(rec):
+    lat, lng = 31.2001, 29.9187                                  # Alexandria
+    out = rec.recommend([], limit=5, lat=lat, lng=lng, radius_km=20)
+    assert len(out) == 5
+    assert all(CITY[r["placeId"]].startswith("Alexandria") for r in out)
+
+
+def test_radius_with_nothing_inside_returns_empty(rec):
+    out = rec.recommend(ids("Cafe Riche"), limit=5, lat=26.0, lng=29.0, radius_km=1)   # middle of the desert
+    assert out == []
+
+
+# ---------------- Arabic user-added places ----------------
+def test_arabic_user_added_beach_gets_beaches(rec):
+    saved = [{"placeId": "u-1", "status": "visited", "name": "بيت جدتي",
+              "category": "شاطئ", "city": "الإسكندرية", "description": "شاطئ هادئ"}]
+    out = rec.recommend(saved, limit=5)
+    assert out[0]["reason"] == "Because you visited بيت جدتي"
+    assert sum(CATEGORY[r["placeId"]] == "beach" for r in out) >= 3
+
+
+def test_arabic_cafe_in_description_only(rec):
+    saved = [{"placeId": "u-2", "status": "visited", "name": "مكاني المفضل",
+              "description": "مقهى صغير في الزمالك"}]
+    out = rec.recommend(saved, limit=5)
+    assert not out[0]["reason"].startswith("Popular")
+    assert sum(CATEGORY[r["placeId"]] in ("cafe", "dessert") for r in out) >= 3

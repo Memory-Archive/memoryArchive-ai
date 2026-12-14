@@ -64,7 +64,7 @@ TEST_USERS = [
 
 
 def _build(places):
-    by_name = {p["name"]: int(p["id"]) for p in places}
+    by_name = {p["name"]: str(p["id"]) for p in places}
     users = []
     for uname, items in TEST_USERS:
         saved = []
@@ -116,7 +116,7 @@ def table(s):
 
 
 def evaluate(places, embedder: str):
-    names = {int(p["id"]): p["name"] for p in places}
+    names = {str(p["id"]): p["name"] for p in places}
     rec = Recommender(places, embedder)
     if rec.backend != embedder:
         sys.exit(f"{embedder}: model could not load (fell back to {rec.backend}); not writing results")
