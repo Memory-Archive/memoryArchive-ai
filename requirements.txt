@@ -3,6 +3,8 @@ uvicorn[standard]
 pydantic-settings
 sentence-transformers
 qdrant-client>=1.10
+numpy
+scikit-learn
 pymysql
 pytest
 httpx

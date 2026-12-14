@@ -10,4 +10,8 @@ class Settings(BaseSettings):
     embedding_model: str = "intfloat/multilingual-e5-small"
     embedding_version: str = "e5-small-v1"
 
+    # Place recommendations (POST /ai/places/recommend)
+    recommender_embedder: str = "tfidf"      # tfidf | sbert | msbert | e5  (tfidf scored best, see docs/recommendations)
+    places_path: str | None = None           # default: app/data/places.json
+
 settings = Settings()
