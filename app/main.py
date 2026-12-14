@@ -46,12 +46,15 @@ def search(req: SearchIn):
 
 # ---------- place recommendations ----------
 
-@router.post("/places/recommend", response_model=list[Recommendation])
+@router.post("/places/recommend", response_model=list[Recommendation], response_model_exclude_none=True)
 def recommend_places(req: RecommendIn):
     return recommender.get_recommender().recommend(
         [s.model_dump(exclude_none=True) for s in req.savedPlaces],
         [r.model_dump() for r in req.ratings],
         req.limit,
+        lat=req.lat,
+        lng=req.lng,
+        radius_km=req.radiusKm,
     )
 
 
