@@ -1,0 +1,363 @@
+﻿id,name,lat,lng,city,category,description,popularity,coord_precision
+1,Abou Tarek Koshary,30.0504,31.2413,Cairo - Downtown,restaurant,"Cairo's most famous koshary spot, a multi-storey institution serving huge bowls of rice, lentils and pasta.",5,area
+2,Koshary El Tahrir - Downtown,30.0468,31.2387,Cairo - Downtown,restaurant,"Popular koshary chain branch near Tahrir, cheap and quick Egyptian street food.",4,area
+3,Felfela - Downtown,30.0474,31.2394,Cairo - Downtown,restaurant,"Classic Egyptian restaurant since 1959 serving ful, falafel, mezze and grills in quirky decor.",4,area
+4,Zooba - Zamalek,30.0617,31.2197,Cairo - Zamalek,restaurant,"Modern Egyptian street food with creative taameya, koshary and hawawshi in a colourful spot.",5,area
+5,Sobhy Kaber,30.083,31.245,Cairo - Shubra,restaurant,"Legendary Shubra grill house for kofta, kebab and Egyptian mahshi.",4,area
+6,Andrea Mariouteya,29.987,31.153,Giza - Haram,restaurant,"Garden restaurant famous for grilled chicken, fresh baladi bread and mezze near the pyramids.",4,area
+7,Abou Shakra - Kasr El Aini,30.03,31.233,Cairo - Kasr El Aini,restaurant,"Old Cairo kebab and kofta house, a reference for Egyptian grills since the 1940s.",3,area
+8,Kebdet El Prince,30.076,31.206,Giza - Imbaba,restaurant,"Crowded Imbaba eatery known for liver sandwiches, sausage and Egyptian tagines.",4,area
+9,Abou El Sid - Zamalek,30.064,31.219,Cairo - Zamalek,restaurant,Atmospheric restaurant serving home-style Egyptian dishes like molokhia and stuffed pigeon.,4,area
+10,Naguib Mahfouz Cafe,30.0478,31.2617,Cairo - Islamic Cairo,restaurant,Ornate restaurant-cafe inside Khan el-Khalili with Egyptian food and oriental decor.,3,area
+11,Taboula - Garden City,30.037,31.232,Cairo - Garden City,restaurant,"Cosy Lebanese restaurant with mezze, grills and fresh bread.",3,area
+12,Sequoia,30.073,31.223,Cairo - Zamalek,restaurant,"Nile-side lounge restaurant at Zamalek's northern tip with mezze, sushi and shisha.",4,area
+13,Le Pacha 1901,30.059,31.221,Cairo - Zamalek,restaurant,"Moored Nile boat holding several restaurants, from Italian to oriental grills.",3,area
+14,Crave - Zamalek,30.065,31.218,Cairo - Zamalek,restaurant,"Comfort-food restaurant for burgers, pasta, salads and brunch.",3,area
+15,Lucille's,29.9605,31.2585,Cairo - Maadi,restaurant,"Maadi's American diner, famous for its burgers and big breakfasts.",4,area
+16,Maison Thomas - Zamalek,30.0612,31.221,Cairo - Zamalek,restaurant,Historic French-style deli serving thin-crust pizza since 1922.,4,area
+17,Kebabgy,30.042,31.224,Cairo - Zamalek,restaurant,Nile-terrace restaurant for Egyptian grills and kebab on Gezira Island.,3,area
+18,Farahat,30.0465,31.26,Cairo - Islamic Cairo,restaurant,Small Al-Azhar street restaurant famous for grilled and stuffed pigeon.,3,area
+19,El Dahan,30.0476,31.2625,Cairo - Islamic Cairo,restaurant,Long-running kebab and kofta restaurant by the Al-Hussein mosque.,4,area
+20,Fasahet Somaya,30.0485,31.243,Cairo - Downtown,restaurant,Tiny downtown spot serving home-cooked Egyptian dishes from a daily menu.,3,area
+21,Estoril,30.0485,31.2395,Cairo - Downtown,restaurant,Old downtown restaurant-bar with Mediterranean and Egyptian dishes.,3,area
+22,Greek Club,30.048,31.2385,Cairo - Downtown,restaurant,Historic Greek club terrace above Talaat Harb serving mezze and grills.,3,area
+23,Cairo Kitchen - Zamalek,30.06,31.222,Cairo - Zamalek,restaurant,"Bright Egyptian home-cooking restaurant with koshary, salads and stews.",3,area
+24,Zitouni,30.036,31.23,Cairo - Garden City,restaurant,Upscale Egyptian restaurant in the Four Seasons Nile Plaza.,3,area
+25,Tabla Luna,29.959,31.257,Cairo - Maadi,restaurant,"Colourful Latin American restaurant with enchiladas, nachos and tacos.",3,area
+26,Studio Masr - Al-Azhar Park,30.041,31.265,Cairo - Islamic Cairo,restaurant,Egyptian grills and mezze on a terrace inside Al-Azhar Park.,3,area
+27,Citadel View,30.04,31.2655,Cairo - Islamic Cairo,restaurant,Al-Azhar Park restaurant with oriental food and sunset views of the Citadel.,4,area
+28,Buffalo Burger - Mohandessin,30.057,31.201,Giza - Mohandessin,restaurant,Egyptian burger chain known for its loaded burgers and fries.,4,area
+29,Pier 88,30.059,31.2215,Cairo - Zamalek,restaurant,Italian restaurant and lounge on a Nile boat in Zamalek.,3,area
+30,Birdcage,30.042,31.232,Cairo - Garden City,restaurant,Thai restaurant in the Semiramis InterContinental.,2,area
+31,Rossini,30.091,31.33,Cairo - Heliopolis,restaurant,Heliopolis Italian and seafood restaurant popular for family dinners.,3,area
+32,El Shabrawy - Mohandessin,30.055,31.205,Giza - Mohandessin,restaurant,Busy ful and falafel joint for a cheap Egyptian breakfast.,3,area
+33,Left Bank,30.0655,31.2195,Cairo - Zamalek,restaurant,"Riverside restaurant-cafe with Nile views, international food and shisha.",3,area
+34,Le Chantilly,30.0905,31.3225,Cairo - Heliopolis,restaurant,Long-standing Heliopolis restaurant and bakery with a garden terrace.,2,area
+35,Pepenero,30.0907,31.3228,Cairo - Heliopolis,restaurant,"Modern Italian-Asian restaurant with pasta, sushi and grills.",3,area
+36,Abo Sherif,30.096,31.328,Cairo - Heliopolis,restaurant,Heliopolis restaurant for Egyptian grills and kebab.,3,area
+37,Halaket El Samak,30.082,31.336,Cairo - Heliopolis,restaurant,Seafood restaurant where you pick fresh fish and shrimp to be grilled or fried.,3,area
+38,Gaya Sushi,29.964,31.274,Cairo - Maadi,restaurant,Neighbourhood sushi restaurant in Degla Maadi.,3,area
+39,The Platform,29.97,31.245,Cairo - Maadi,restaurant,Nile-side food court on the Maadi Corniche with many restaurants and cafes.,4,area
+40,Sizzler Steak House,29.959,31.256,Cairo - Maadi,restaurant,Long-running Maadi steakhouse with grills and steaks.,3,area
+41,Desoky & Soda,29.961,31.259,Cairo - Maadi,restaurant,Casual Egyptian street-food spot for sandwiches and sides.,3,area
+42,Kazouza,29.9615,31.2575,Cairo - Maadi,restaurant,Fun Egyptian diner with modern takes on street food.,3,area
+43,Ovio - Maadi,29.958,31.262,Cairo - Maadi,restaurant,Stylish all-day restaurant with European dishes and a terrace.,3,area
+44,Asmak Bahary,30.06,31.345,Cairo - Nasr City,restaurant,Alexandrian-style seafood restaurant on Makram Ebeid Street.,3,area
+45,Mori Sushi - Cairo Festival City,30.029,31.4085,Cairo - New Cairo,restaurant,Popular Egyptian sushi chain branch inside Cairo Festival City.,3,area
+46,Leila - Cairo Festival City,30.0292,31.4082,Cairo - New Cairo,restaurant,"Lebanese restaurant with mezze, grills and manakish.",3,area
+47,Vapiano - Cairo Festival City,30.0288,31.4078,Cairo - New Cairo,restaurant,Fresh pasta and pizza made in front of you.,3,area
+48,Nisantasi - Cairo Festival City,30.0291,31.4088,Cairo - New Cairo,restaurant,"Turkish restaurant with kebabs, pide and Turkish breakfast.",3,area
+49,Tamara Lebanese Bistro,30.0287,31.4083,Cairo - New Cairo,restaurant,"Lebanese bistro with mezze, shawarma and grills.",3,area
+50,Capital Grill,30.016,31.438,Cairo - New Cairo,restaurant,Steak and grill restaurant in the Fifth Settlement.,3,area
+51,The Smokery - New Cairo,30.023,31.465,Cairo - New Cairo,restaurant,"Upscale seafood, smoked dishes and sushi on 90th Street.",3,area
+52,Babel - Waterway,30.042,31.46,Cairo - New Cairo,restaurant,Lebanese restaurant at the Waterway with mezze and grills.,3,area
+53,Esca Terrenal - Waterway,30.0425,31.4605,Cairo - New Cairo,restaurant,Mediterranean restaurant and lounge at 5A by the Waterway.,3,area
+54,Asmak - Mirage City,30.069,31.444,Cairo - New Cairo,restaurant,Elegant seafood restaurant with fresh fish and Mediterranean plates.,3,area
+55,Em Sherif - Park St,30.056,30.96,Giza - Sheikh Zayed,restaurant,Fine Lebanese dining with a long parade of mezze.,4,area
+56,Sachi - Park St,30.0565,30.9605,Giza - Sheikh Zayed,restaurant,Trendy Asian-fusion restaurant with sushi and a chic terrace.,4,area
+57,Mayrig - Arkan,30.023,30.9775,Giza - Sheikh Zayed,restaurant,"Armenian restaurant with manti, kebabs and mezze in Arkan Plaza.",3,area
+58,Willow's - Arkan,30.0232,30.9778,Giza - Sheikh Zayed,restaurant,Cosy European-style restaurant known for breakfast and brunch.,3,area
+59,Izakaya - Palm Central,30.012,30.993,Giza - Sheikh Zayed,restaurant,Japanese izakaya with sushi and small plates.,3,area
+60,Crimson Bar & Grill,30.015,31.038,Giza - New Giza,restaurant,Cave-inspired grill restaurant and lounge in New Giza.,2,area
+61,Eatery - Capital Promenade,30.0452,30.9852,Giza - Sheikh Zayed,restaurant,All-day restaurant with international comfort food.,3,area
+62,Warda - ChillOut,30.027,30.986,Giza - Sheikh Zayed,restaurant,Egyptian restaurant serving classics in a modern setting.,3,area
+63,139 Pavilion,29.986,31.131,Giza - Pyramids,restaurant,Mena House terrace restaurant with views straight onto the Great Pyramid.,3,area
+64,9 Pyramids Lounge,29.977,31.131,Giza - Pyramids,restaurant,Egyptian food and drinks on the Giza plateau with panoramic pyramid views.,4,area
+65,El Fishawy Cafe,30.0475,31.2622,Cairo - Islamic Cairo,cafe,"Legendary centuries-old ahwa in Khan el-Khalili with mirrors, mint tea and shisha.",5,area
+66,Al Hussein Cafes,30.0482,31.263,Cairo - Islamic Cairo,cafe,"Row of traditional ahwas by Al-Hussein square, lively late into the night.",4,area
+67,Cafe Riche,30.0471,31.238,Cairo - Downtown,cafe,"Historic downtown cafe since 1908, a hangout of writers and artists.",4,area
+68,Groppi,30.0487,31.2408,Cairo - Downtown,cafe,Classic art-deco patisserie and tea room on Talaat Harb Square.,3,area
+69,Zahret El Bustan,30.0494,31.2403,Cairo - Downtown,cafe,"Old-school downtown ahwa with backgammon, tea and an artsy crowd.",3,area
+70,El Horreya Cafe,30.045,31.241,Cairo - Downtown,cafe,High-ceilinged 1930s ahwa at Bab El Louq with chess and backgammon.,3,area
+71,Borsa Cafe,30.0485,31.2405,Cairo - Downtown,cafe,"Pedestrian alley of outdoor ahwas by the old stock exchange, cheap shisha.",3,area
+72,Kafein,30.049,31.243,Cairo - Downtown,cafe,Quiet downtown coffee shop with art on the walls and live jazz evenings.,3,area
+73,A l'Americaine,30.0505,31.2425,Cairo - Downtown,cafe,Vintage downtown cafe and patisserie from the 1940s.,2,area
+74,Eish + Malh,30.0505,31.24,Cairo - Downtown,cafe,Cosy downtown cafe and Italian kitchen in a restored historic building.,3,area
+75,Antique Khana,30.052,31.231,Cairo - Downtown,cafe,Cafe-gallery full of antiques and vintage furniture.,2,area
+76,Simonds Zamalek,30.0617,31.2209,Cairo - Zamalek,cafe,Old Zamalek bakery and coffee bar serving espresso and croissants.,3,area
+77,Cake Cafe - Zamalek,30.0632,31.2185,Cairo - Zamalek,cafe,"Cosy cafe with homemade cakes, brunch and indoor and outdoor seating.",4,area
+78,FIKA - Zamalek,30.0645,31.22,Cairo - Zamalek,cafe,"Swedish-style cafe with coffee, cinnamon buns and light bites.",3,area
+79,Sufi Bookstore,30.061,31.219,Cairo - Zamalek,cafe,Bookshop-cafe with Arabic and English books and a relaxed reading corner.,3,area
+80,Granita,30.057,31.222,Cairo - Zamalek,cafe,"Concept cafeteria next to All Saints Cathedral, good for coffee and work.",3,area
+81,Fornalia,30.0605,31.2203,Cairo - Zamalek,cafe,Egyptian bakery on El Maraashly Street with baked goods and coffee.,3,area
+82,L'Aroma Gourmet Coffee,30.0628,31.2208,Cairo - Zamalek,cafe,Small specialty coffee shop on the island.,2,area
+83,Pottery Cafe,30.066,31.2195,Cairo - Zamalek,cafe,"Popular Zamalek cafe with breakfast, salads and desserts.",4,area
+84,The Coffee Bean & Tea Leaf - Zamalek,30.0662,31.2197,Cairo - Zamalek,cafe,Coffee chain branch on Abou El Feda Street overlooking the Nile.,3,area
+85,Cilantro - Zamalek,30.062,31.22,Cairo - Zamalek,cafe,"Egyptian coffee chain with frappes, sandwiches and study tables.",3,area
+86,Beano's - Zamalek,30.0615,31.2215,Cairo - Zamalek,cafe,"Coffee chain branch, a quiet spot to study with cheesecake and paninis.",3,area
+87,Diwan Bookstore Cafe,30.062,31.2215,Cairo - Zamalek,cafe,Cafe corner inside Zamalek's best-known bookshop.,3,area
+88,Euro Deli,30.0605,31.2175,Cairo - Zamalek,cafe,Deli and cafe on Taha Hussein Street with sandwiches and coffee.,2,area
+89,Room Art Space - Garden City,30.0365,31.2325,Cairo - Garden City,cafe,Cafe and art space in an old Garden City villa with events and concerts.,3,area
+90,Caffe Greco - Maadi,29.9608,31.2582,Cairo - Maadi,cafe,Road 9 coffee shop many call the best coffee in Cairo.,4,area
+91,Cafe Supreme - Courtyard Maadi,29.96,31.276,Cairo - Maadi,cafe,"Cafe overlooking the Courtyard square, known for its pasta and coffee.",3,area
+92,Amphitrion,30.0905,31.323,Cairo - Heliopolis,cafe,Historic Heliopolis cafe from the 1920s with a wide street terrace.,3,area
+93,The House Cafe,30.053,31.203,Giza - Mohandessin,cafe,"Relaxed cafe for breakfast, coffee and desserts.",3,area
+94,City Drink,30.038,31.21,Giza - Dokki,cafe,"Dokki juice shop famous for fresh mango, strawberry and cocktails.",2,area
+95,Paul - Downtown Mall,30.0255,31.4705,Cairo - New Cairo,cafe,"French bakery-cafe with pastries, sandwiches and coffee.",3,area
+96,Brioche Doree - Downtown Mall,30.0257,31.4708,Cairo - New Cairo,cafe,French bakery cafe for croissants and coffee.,2,area
+97,CoffeeShop Company - Downtown Mall,30.0253,31.4702,Cairo - New Cairo,cafe,Viennese-style coffee chain branch in New Cairo.,2,area
+98,Koffee Kulture - Arkan,30.0228,30.9772,Giza - Sheikh Zayed,cafe,Specialty coffee bar in Arkan Plaza.,3,area
+99,Bocca - Capital Promenade,30.045,30.985,Giza - Sheikh Zayed,cafe,"Eatery and social cafe with coffee, brunch and desserts.",3,area
+100,El Abd Patisserie,30.05,31.242,Cairo - Downtown,dessert,"Iconic downtown sweet shop with queues for ice cream, basbousa and petits fours.",5,area
+101,El Malky - Hussein,30.048,31.2628,Cairo - Islamic Cairo,dessert,"Traditional dessert shop for roz bel laban, om ali and mahalabeya.",3,area
+102,Mandarine Koueider - Zamalek,30.063,31.219,Cairo - Zamalek,dessert,Famous Egyptian ice cream and oriental sweets since 1928.,4,area
+103,NOLA Cupcakes,30.0625,31.2205,Cairo - Zamalek,dessert,Cupcake shop on Brazil Street with creative flavours.,3,area
+104,Dip N Dip - Cairo Festival City,30.0289,31.4087,Cairo - New Cairo,dessert,"Chocolate dessert cafe with crepes, waffles and fondue.",3,area
+105,City Stars,30.073,31.346,Cairo - Nasr City,mall,"One of Cairo's biggest malls with shops, cinemas, restaurants and a theme park.",5,area
+106,Cairo Festival City Mall,30.029,31.408,Cairo - New Cairo,mall,"Huge open-air and indoor mall with shops, restaurants and fountains.",5,area
+107,Mall of Arabia,30.007,30.974,Giza - 6th of October,mall,"Large West Cairo mall with brands, cinemas and a food court.",5,area
+108,Mall of Egypt,29.972,31.017,Giza - 6th of October,mall,"Mega mall home to Ski Egypt, cinemas and hundreds of shops.",5,area
+109,Arkan Plaza,30.023,30.979,Giza - Sheikh Zayed,mall,Open-air lifestyle mall packed with restaurants and cafes.,4,area
+110,Downtown Mall - New Cairo,30.0255,31.4705,Cairo - New Cairo,mall,"Outdoor mall on 90th Street with cafes, restaurants and shops.",4,area
+111,Point 90 Mall,30.02,31.495,Cairo - New Cairo,mall,"Mall near AUC with cinemas, a food court and stores.",3,area
+112,The Waterway,30.041,31.459,Cairo - New Cairo,mall,"Upscale waterfront strip of restaurants, cafes and lounges.",4,area
+113,Concord Plaza,30.028,31.47,Cairo - New Cairo,mall,Open-air hub with more than 30 restaurants and cafes.,3,area
+114,Galleria 40,30.022,30.982,Giza - Sheikh Zayed,mall,Shopping and dining mall on the 26th of July axis.,3,area
+115,Americana Plaza - New Cairo,30.023,31.472,Cairo - New Cairo,mall,Shopping plaza with restaurants and shops on South 90th Street.,3,area
+116,Genena Mall,30.063,31.333,Cairo - Nasr City,mall,Nasr City mall popular for shopping and a cinema.,3,area
+117,Open Air Mall Madinaty,30.097,31.638,Cairo - Madinaty,mall,"Open-air mall with restaurants, cafes and green spaces.",4,area
+118,Park St,30.0558,30.9598,Giza - Sheikh Zayed,mall,Outdoor dining and shopping street with fountains and upscale restaurants.,4,area
+119,Capital Promenade,30.0448,30.9848,Giza - Sheikh Zayed,mall,Open-air dining strip with cafes and restaurants.,3,area
+120,Swan Lake - New Cairo,30.01,31.41,Cairo - New Cairo,mall,Dining destination with a lake and upscale restaurants.,3,area
+121,The Courtyard Maadi,29.9602,31.2765,Cairo - Maadi,mall,European-style square surrounded by restaurants and cafes.,3,area
+122,Al-Azhar Park,30.0406,31.2647,Cairo - Islamic Cairo,park,"Landscaped hilltop park with fountains, gardens and sunset views over historic Cairo.",5,site
+123,Fish Garden,30.061,31.215,Cairo - Zamalek,park,Small hilly Zamalek garden with grottoes and old aquariums.,3,site
+124,Orman Botanical Garden,30.028,31.212,Giza - Dokki,park,"Historic botanical garden opposite Cairo University, famous for its spring flower show.",4,site
+125,Giza Zoo,30.024,31.214,Giza - Dokki,park,One of the oldest zoos in Africa with large shady gardens.,3,site
+126,International Park,30.065,31.344,Cairo - Nasr City,park,Big Nasr City park with sections themed after countries and a small train.,3,site
+127,Merryland Park,30.095,31.319,Cairo - Heliopolis,park,"Renovated Heliopolis park with a lake, walking paths and cafes.",3,site
+128,Family Park,30.065,31.47,Cairo - New Cairo,park,"Large New Cairo park with rides, picnic lawns and kids' activities.",4,site
+129,Japanese Garden,29.847,31.334,Cairo - Helwan,park,"Quiet Helwan garden with Buddha statues, a pond and Asian-style bridges.",2,site
+130,Andalusian Garden,30.044,31.226,Cairo - Zamalek,park,Riverside garden in Andalusian style with terraces and fountains.,3,site
+131,Al Horreya Garden,30.045,31.225,Cairo - Zamalek,park,Garden near the Opera House with statues of Egyptian figures.,2,site
+132,Al Fustat Park,30.015,31.245,Cairo - Fustat,park,"Vast open park in Old Cairo for picnics, sports and long walks.",3,site
+133,Maadi Island,29.99,31.233,Cairo - Dar El Salam,park,"Nile island garden with green lawns, restaurants and river views.",3,site
+134,Central Park - New Capital,30.015,31.735,Cairo - New Capital,park,Large new green river park in the New Administrative Capital.,3,site
+135,Wadi Degla Protectorate,29.96,31.33,Cairo - Maadi,nature,"Desert valley on Cairo's edge for hiking, cycling and fossil spotting.",3,site
+136,Cairo Opera House,30.0425,31.2245,Cairo - Zamalek,entertainment,"Cultural complex for opera, ballet, Arabic music concerts and galleries.",4,site
+137,El Sawy Culturewheel,30.062,31.226,Cairo - Zamalek,entertainment,"Arts centre under a Zamalek bridge hosting concerts, plays and workshops.",4,site
+138,Cairo Jazz Club,30.059,31.214,Giza - Agouza,entertainment,"Live music venue and nightclub, a staple of Cairo's music scene.",4,site
+139,Darb 1718,30.005,31.24,Cairo - Fustat,entertainment,Contemporary art and culture centre in Old Cairo with exhibitions and concerts.,3,site
+140,Townhouse Gallery,30.05,31.238,Cairo - Downtown,entertainment,Independent contemporary art gallery in downtown's workshops area.,2,site
+141,Cinema Zawya,30.05,31.242,Cairo - Downtown,entertainment,Arthouse cinema showing independent and Arab films.,3,site
+142,Wekalet El Ghouri,30.0458,31.2588,Cairo - Islamic Cairo,entertainment,Mamluk caravanserai famous for evening Tannoura Sufi whirling shows.,4,site
+143,Pyramids Sound and Light Show,29.976,31.14,Giza - Pyramids,entertainment,Night show that lights up the pyramids and Sphinx with narration.,4,site
+144,Nile Maxim,30.052,31.224,Cairo - Zamalek,entertainment,Dinner cruise on the Nile with live music and a show.,3,site
+145,Ski Egypt,29.9725,31.0175,Giza - 6th of October,entertainment,Indoor snow park inside Mall of Egypt with skiing and penguins.,5,site
+146,KidZania Cairo,30.023,30.978,Giza - Sheikh Zayed,entertainment,Kids' city where children role-play real jobs.,4,site
+147,Dream Park,29.985,31.04,Giza - 6th of October,entertainment,Big amusement park with roller coasters and rides.,3,site
+148,Magic Galaxy - City Stars,30.0732,31.3462,Cairo - Nasr City,entertainment,Indoor amusement park with rides and arcade games.,3,site
+149,Cairo Land,30.018,31.248,Cairo - Salah Salem,entertainment,Classic Cairo amusement park with rides for families.,3,site
+150,Zed Park,30.048,30.992,Giza - Sheikh Zayed,entertainment,"Family park with rides, lawns and restaurants.",3,site
+151,Khan el-Khalili,30.0477,31.2623,Cairo - Islamic Cairo,market,"Centuries-old bazaar of narrow alleys selling lamps, spices, silver and souvenirs.",5,site
+152,Street of the Tentmakers,30.042,31.258,Cairo - Islamic Cairo,market,Covered medieval street of craftsmen sewing colourful khayamiya appliques.,3,site
+153,Wekalet El Balah,30.061,31.229,Cairo - Bulaq,market,Huge fabric and second-hand clothes market in Bulaq.,3,site
+154,Great Pyramid of Giza,29.9792,31.1342,Giza - Pyramids,landmark,The largest of the three Giza pyramids and the last surviving ancient wonder.,5,site
+155,Great Sphinx of Giza,29.9753,31.1376,Giza - Pyramids,landmark,Limestone statue with a lion's body and a pharaoh's head guarding the plateau.,5,site
+156,Pyramids Panorama Point,29.972,31.127,Giza - Pyramids,landmark,Viewpoint in the desert showing all nine Giza pyramids in one frame.,4,site
+157,Grand Egyptian Museum,29.9946,31.1196,Giza - Pyramids,museum,Huge new museum near the pyramids with the full Tutankhamun collection.,5,site
+158,Egyptian Museum in Tahrir,30.0478,31.2336,Cairo - Downtown,museum,Historic museum packed with pharaonic antiquities and royal treasures.,5,site
+159,National Museum of Egyptian Civilization,30.0081,31.248,Cairo - Fustat,museum,"Modern museum telling Egypt's story, home of the Royal Mummies Hall.",4,site
+160,Museum of Islamic Art,30.0444,31.2525,Cairo - Bab El Khalq,museum,"Rich Islamic art collection of ceramics, manuscripts and metalwork.",3,site
+161,Coptic Museum,30.006,31.2305,Cairo - Coptic Cairo,museum,Largest collection of Coptic Christian art and manuscripts.,3,site
+162,Manial Palace,30.0265,31.2296,Cairo - Manial,museum,Prince Mohamed Ali's palace mixing Ottoman and Moorish styles in lush gardens.,3,site
+163,Abdeen Palace Museum,30.0432,31.2478,Cairo - Abdeen,museum,"Former royal palace with museums of weapons, silver and gifts.",3,site
+164,Gayer-Anderson Museum,30.0283,31.2499,Cairo - Sayeda Zeinab,museum,Two joined Ottoman houses full of mashrabiya and antique collections.,3,site
+165,Mahmoud Khalil Museum,30.038,31.22,Giza - Dokki,museum,Nile-side villa with European paintings including Van Gogh and Monet.,2,site
+166,Museum of Modern Egyptian Art,30.043,31.225,Cairo - Zamalek,museum,Opera grounds museum of 20th-century Egyptian painting and sculpture.,2,site
+167,Umm Kulthum Museum,30.007,31.225,Cairo - Roda,museum,Small museum about the legendary singer at the Manasterly Palace.,2,site
+168,Baron Empain Palace,30.0866,31.3302,Cairo - Heliopolis,landmark,Hindu-temple-style mansion restored as a museum in Heliopolis.,4,site
+169,Cairo Tower,30.0459,31.2243,Cairo - Zamalek,landmark,Lattice tower on Gezira Island with a 360-degree view of the city.,4,site
+170,Tahrir Square,30.0444,31.2357,Cairo - Downtown,landmark,Central square of modern Cairo with an obelisk and ram-headed sphinxes.,4,site
+171,Qasr El Nil Bridge,30.0435,31.2295,Cairo - Downtown,landmark,Lion-guarded bridge where Cairenes stroll at night over the Nile.,3,site
+172,Mokattam Corniche,30.013,31.285,Cairo - Mokattam,landmark,Cliff-top promenade with a sweeping night view of Cairo and cafes.,3,site
+173,Iconic Tower,30.011,31.699,Cairo - New Capital,landmark,Africa's tallest skyscraper in the New Administrative Capital.,3,site
+174,Cairo Citadel,30.0299,31.2611,Cairo - Islamic Cairo,historical site,"Medieval Salah El-Din fortress with mosques, museums and city views.",5,site
+175,Al-Muizz Street,30.051,31.2617,Cairo - Islamic Cairo,historical site,"Pedestrian street lined with Fatimid and Mamluk monuments, magical at night.",5,site
+176,Bayt Al-Suhaymi,30.052,31.262,Cairo - Islamic Cairo,historical site,Ottoman merchant's house with courtyards and mashrabiya windows.,3,site
+177,Qalawun Complex,30.05,31.261,Cairo - Islamic Cairo,historical site,Mamluk mausoleum and hospital complex with stunning interiors.,3,site
+178,Bab Zuweila,30.0429,31.2577,Cairo - Islamic Cairo,historical site,Medieval city gate with twin minarets you can climb.,3,site
+179,Step Pyramid of Djoser,29.8713,31.2165,Giza - Saqqara,historical site,The oldest stone pyramid in Egypt at the Saqqara necropolis.,4,site
+180,Mosque of Muhammad Ali,30.0287,31.2599,Cairo - Islamic Cairo,religious site,Ottoman-style alabaster mosque crowning the Citadel.,5,site
+181,Al-Azhar Mosque,30.0457,31.2627,Cairo - Islamic Cairo,religious site,Fatimid mosque and one of the oldest universities in the world.,4,site
+182,Mosque of Al-Hussein,30.048,31.2635,Cairo - Islamic Cairo,religious site,"Beloved mosque at the heart of the Hussein district, busy in Ramadan.",4,site
+183,Sultan Hassan Mosque,30.0322,31.2564,Cairo - Islamic Cairo,religious site,Monumental Mamluk mosque-madrasa with a huge marble courtyard.,4,site
+184,Mosque of Ibn Tulun,30.0287,31.2495,Cairo - Sayeda Zeinab,religious site,Vast 9th-century mosque with a spiral minaret.,4,site
+185,The Hanging Church,30.0053,31.2302,Cairo - Coptic Cairo,religious site,Coptic church built over a Roman gatehouse with famous icons.,4,site
+186,Cave Church,30.0325,31.278,Cairo - Mokattam,religious site,Huge church carved into the Mokattam cliffs above Garbage City.,4,site
+187,Basilique Heliopolis,30.087,31.325,Cairo - Heliopolis,religious site,Byzantine-style basilica at the centre of old Heliopolis.,3,site
+188,Al-Fattah Al-Aleem Mosque,30.024,31.749,Cairo - New Capital,religious site,One of Egypt's largest mosques in the New Capital.,3,site
+189,Groppi - Korba,30.09,31.3235,Cairo - Heliopolis,cafe,Heliopolis branch of the historic tea room on El Ahram Street in Korba.,3,area
+190,Petit Palmyra,30.0902,31.3232,Cairo - Heliopolis,restaurant,Old Korba restaurant with European and Egyptian dishes.,2,area
+191,The Garden Cafe - Korba,30.0903,31.3233,Cairo - Heliopolis,cafe,Garden cafe and gastropub on El Ahram Street in Korba.,3,area
+192,Sachi - Korba,30.0908,31.324,Cairo - Heliopolis,restaurant,Mediterranean restaurant on Cleopatra Street in Korba.,3,area
+193,Blaze - Almaza,30.085,31.34,Cairo - Heliopolis,cafe,"Busy Heliopolis cafe with coffee, desserts and shisha.",3,area
+194,Hawawshino - Korba,30.0901,31.3228,Cairo - Heliopolis,restaurant,Egyptian street-food spot specialising in hawawshi meat bread.,3,area
+195,Ayadina - Korba,30.0909,31.3242,Cairo - Heliopolis,restaurant,"Lebanese restaurant with mezze, manakish and grills.",3,area
+196,Al Manzil - Korba,30.0906,31.3226,Cairo - Heliopolis,restaurant,Lebanese restaurant off Baghdad Street.,2,area
+197,Nomadic Coffee - Korba,30.0895,31.3245,Cairo - Heliopolis,cafe,Specialty coffee shop on El Thawra Street.,3,area
+198,Harris Cafe - Korba,30.0904,31.323,Cairo - Heliopolis,cafe,"Korba cafe with coffee, breakfast and desserts.",3,area
+199,Starbucks - Korba,30.0903,31.3234,Cairo - Heliopolis,cafe,Coffee chain branch on El Ahram Street.,3,area
+200,Jeita - Almaza,30.083,31.342,Cairo - Heliopolis,restaurant,Lebanese restaurant on El Thawra Street.,2,area
+201,Steak Out - Almaza,30.0845,31.346,Cairo - Heliopolis,restaurant,Egyptian steakhouse chain for burgers and grills.,2,area
+202,Kazoku - Swan Lake,30.0102,31.4102,Cairo - New Cairo,restaurant,Highly rated Japanese restaurant with sushi and robata grill.,4,area
+203,Crave - Waterway,30.0418,31.4598,Cairo - New Cairo,restaurant,Comfort-food restaurant at the Waterway.,3,area
+204,Qahwa - Waterway,30.0422,31.4602,Cairo - New Cairo,cafe,Coffee shop at the Waterway serving Egyptian-inspired coffee drinks.,3,area
+205,Brown Nose - Waterway,30.0421,31.4597,Cairo - New Cairo,cafe,Local coffee shop known for popularising the Spanish latte in Egypt.,4,area
+206,Cafe Supreme - Concord Plaza,30.0282,31.4702,Cairo - New Cairo,cafe,Cafe with coffee and pasta in Concord Plaza.,3,area
+207,Pottery Cafe - Meeting Point,30.0265,31.46,Cairo - New Cairo,cafe,New Cairo branch of the Zamalek favourite at Meeting Point.,3,area
+208,Chili's - Meeting Point,30.0266,31.4602,Cairo - New Cairo,restaurant,"American grill chain with burgers, ribs and fajitas.",2,area
+209,The Tap East,30.038,31.452,Cairo - New Cairo,entertainment,Sports bar and live-music venue in New Cairo.,3,site
+210,Cinnabon - Cairo Festival City,30.0289,31.4081,Cairo - New Cairo,dessert,Cinnamon roll bakery inside Cairo Festival City.,3,area
+211,Eatery - Cairo Festival City,30.0293,31.4084,Cairo - New Cairo,restaurant,All-day international restaurant in Cairo Festival City.,3,area
+212,Grand Cafe - Dokki,30.04,31.206,Giza - Dokki,cafe,"Spacious Dokki cafe for coffee, shisha and watching matches.",3,area
+213,Latino - Dokki,30.039,31.222,Giza - Dokki,restaurant,Nile-side restaurant on El Nile Street.,2,area
+214,Gelati Azza - Mohandessin,30.059,31.198,Giza - Mohandessin,dessert,Cairo branch of the Alexandrian ice cream and Egyptian dessert institution.,3,area
+215,Farghaly Juice,30.056,31.2,Giza - Mohandessin,cafe,"Famous juice shop, the go-to place for fresh mango juice.",3,area
+216,Sobia El Rahmany - Sayeda Zeinab,30.034,31.242,Cairo - Sayeda Zeinab,dessert,Historic shop for sobia drink and Egyptian sweets.,3,area
+217,Sayeda Zeinab Mosque,30.0335,31.2425,Cairo - Sayeda Zeinab,religious site,Popular mosque at the centre of one of Cairo's liveliest districts.,3,site
+218,Belle Epoque - Maadi,29.957,31.256,Cairo - Maadi,restaurant,Boutique hotel restaurant with an elegant dining room in Maadi.,2,area
+219,Walm Coffee - Zamalek,30.0635,31.2195,Cairo - Zamalek,cafe,Small specialty coffee shop in Zamalek.,2,area
+220,Mohamed Ahmed,31.2005,29.9025,Alexandria - Raml Station,restaurant,"Alexandria's best-known ful and falafel restaurant since 1957, packed at breakfast.",5,area
+221,Kadoura,31.205,29.89,Alexandria - Gomrok,restaurant,Famous seafood restaurant where you pick your fish from ice; grilled or fried with rice.,5,area
+222,White & Blue Greek Nautical Club,31.212,29.886,Alexandria - Qaitbay,restaurant,Greek seafood restaurant at the club by Qaitbay with harbour and sea views.,4,area
+223,Fish Market,31.205,29.893,Alexandria - Bahary,restaurant,Seafood restaurant on the Corniche with a big fish display and bay views.,4,area
+224,Ibn Hamido,31.2,29.905,Alexandria - Raml Station,restaurant,"Seafood restaurant known for shrimp, calamari and fish soup.",3,area
+225,Ebn El Balad - Gleem,31.2405,29.965,Alexandria - Gleem,restaurant,Seafront Egyptian grill restaurant with mixed grills and sea views.,3,area
+226,Sea Gull,31.155,29.835,Alexandria - El Max,restaurant,Huge castle-shaped seafood restaurant on the Agami road.,4,area
+227,Balbaa Village,31.26,29.985,Alexandria - Sidi Bishr,restaurant,"Big Egyptian restaurant famous for kofta, kebab and grilled meats.",4,area
+228,Soori,31.212,29.948,Alexandria - Smouha,restaurant,"Syrian restaurant with shawarma, grills and mezze.",3,area
+229,Leila - Kafr Abdo,31.2385,29.9585,Alexandria - Kafr Abdo,restaurant,"Lebanese restaurant with outdoor seating, mezze and grills.",3,area
+230,Ole,31.2382,29.9588,Alexandria - Kafr Abdo,restaurant,Spanish restaurant with tapas and paella.,3,area
+231,Sea Mermaid,31.2065,29.8825,Alexandria - Bahary,restaurant,"Local seafood spot behind Abu al-Abbas mosque, fresh and affordable.",3,area
+232,Zephyrion,31.322,30.064,Alexandria - Abu Qir,restaurant,Historic Greek seafood restaurant on the beach in Abu Qir since 1929.,4,area
+233,China House - Cecil,31.2015,29.901,Alexandria - Raml Station,restaurant,Asian restaurant atop the Cecil Hotel with sea views.,2,area
+234,Cap d'Or,31.1985,29.8975,Alexandria - Mansheya,restaurant,Art-nouveau bar-restaurant with seafood plates since the 1940s.,3,area
+235,Abou Ashraf,31.206,29.887,Alexandria - Bahary,restaurant,"Bahary seafood restaurant, a local favourite for fish and shrimp.",3,area
+236,Samakmak,31.208,29.878,Alexandria - Bahary,restaurant,Seafood restaurant in Ras El Tin known for crab and shrimp tagines.,3,area
+237,Elite Restaurant,31.1995,29.902,Alexandria - Raml Station,restaurant,Historic Greek-run cafe-restaurant from 1950s Alexandria.,3,area
+238,Brazilian Coffee Stores,31.199,29.899,Alexandria - Raml Station,cafe,Historic coffee roaster since 1929 serving strong coffee at the counter.,4,area
+239,Delices Patisserie,31.201,29.902,Alexandria - Raml Station,cafe,Greek-founded patisserie from 1922 with a sea-facing terrace.,4,area
+240,Trianon,31.2005,29.901,Alexandria - Raml Station,cafe,Art-nouveau cafe from the 1930s near Ramleh station.,4,area
+241,Athineos,31.2015,29.9035,Alexandria - Raml Station,cafe,Greek cafe and patisserie from 1900 overlooking the Corniche.,3,area
+242,Sofianopoulo Coffee Store,31.198,29.8995,Alexandria - Raml Station,cafe,Vintage coffee shop famous for freshly roasted beans.,3,area
+243,Teatro Eskendria,31.1975,29.905,Alexandria - Downtown,cafe,Cafe and arts space on Fouad Street with concerts and exhibitions.,3,area
+244,Roastery - Fouad St,31.1978,29.904,Alexandria - Downtown,cafe,"Cafe-restaurant with breakfast, burgers and coffee near Raml Station.",3,area
+245,The Bakery Shop - Fouad St,31.1972,29.9045,Alexandria - Downtown,cafe,Bakery cafe in the L Passage with pastries and coffee.,3,area
+246,Selsela Cafe,31.21,29.916,Alexandria - Shatby,cafe,"Seaside ahwa right on the rocks with waves, tea and shisha.",4,area
+247,Hamouda Cafe,31.212,29.923,Alexandria - Camp Caesar,cafe,Popular Corniche ahwa in Camp Caesar for tea and shisha.,3,area
+248,Bruxie's,31.2348,29.9505,Alexandria - Stanley,cafe,"Bakery-cafe next to Stanley Bridge famous for bread, croissants and doughnuts.",4,area
+249,007 Cafe,31.2352,29.9508,Alexandria - Stanley,cafe,Cafe-restaurant on El Geish Road by Stanley.,2,area
+250,Costa Coffee - Stanley,31.2355,29.9512,Alexandria - Stanley,cafe,Coffee chain branch on the Corniche at Stanley.,3,area
+251,Cilantro - Stanley,31.2358,29.9515,Alexandria - Stanley,cafe,Egyptian coffee chain branch near Stanley Bridge.,3,area
+252,Rio Cafe - Gleem,31.241,29.964,Alexandria - Gleem,cafe,"Cafe with Mediterranean views, good for breakfast by the sea.",3,area
+253,Latino Cafe - Gleem,31.2402,29.9645,Alexandria - Gleem,cafe,"Busy Gleem cafe with a sea view, coffee and shisha.",3,area
+254,Starbucks - San Stefano,31.2452,29.9692,Alexandria - San Stefano,cafe,Coffee chain branch in San Stefano Grand Plaza.,3,area
+255,Alban Swesra,31.211,29.923,Alexandria - Camp Shezar,dessert,Dairy and dessert shop famous for roz bel laban and feteer.,3,area
+256,San Stefano Grand Plaza,31.245,29.969,Alexandria - San Stefano,mall,"Seafront mall with brands, cinemas and restaurants.",5,area
+257,City Centre Alexandria,31.169,29.947,Alexandria - Desert Road,mall,"Big mall with Carrefour, shops and a food court.",4,area
+258,Green Plaza,31.205,29.953,Alexandria - Smouha,mall,"Mall and hotel complex with shops, cafes and a cinema.",4,area
+259,Montaza Palace Gardens,31.2885,30.0158,Alexandria - Montaza,park,"Royal palace grounds with gardens, palm trees and small beaches.",5,site
+260,Shallalat Gardens,31.201,29.918,Alexandria - Shallalat,park,"Garden with waterfalls, ponds and remains of the old city walls.",4,site
+261,Antoniadis Garden,31.198,29.945,Alexandria - Smouha,park,Historic garden with a Greek-owned palace and marble statues.,3,site
+262,Nouzha Garden,31.1975,29.944,Alexandria - Nouzha,park,Old public garden for picnics and family outings.,3,site
+263,Alexandria Zoo,31.195,29.942,Alexandria - Nouzha,park,"City zoo with shaded gardens, popular with families.",3,site
+264,Mamoura Beach,31.288,30.023,Alexandria - Mamoura,beach,Popular sandy family beach next to Montaza with umbrellas and calm water.,3,site
+265,Stanley Beach,31.2345,29.9495,Alexandria - Stanley,beach,Small city beach with colourful cabins below Stanley Bridge.,3,site
+266,Gleem Bay,31.2405,29.9655,Alexandria - Gleem,beach,"Small bay on the Corniche, popular for a seaside walk and a swim.",3,site
+267,Sidi Bishr Beach,31.266,29.99,Alexandria - Sidi Bishr,beach,Busy public beach with family crowds in summer.,3,site
+268,Miami Beach,31.271,30.001,Alexandria - Miami,beach,Long public beach in east Alexandria.,3,site
+269,Abu Qir Beach,31.32,30.065,Alexandria - Abu Qir,beach,Fishing-town beach famous for seafood restaurants nearby.,3,site
+270,Agami Beach,31.095,29.77,Alexandria - Agami,beach,West Alexandria beach area with clear water and summer chalets.,4,site
+271,Shatby Beach,31.21,29.915,Alexandria - Shatby,beach,Central city beach near the Corniche.,2,site
+272,Sayed Darwish Theatre,31.194,29.907,Alexandria - Downtown,entertainment,"Alexandria's opera house hosting concerts, ballet and plays.",3,site
+273,Spitfire Bar,31.1988,29.899,Alexandria - Mansheya,entertainment,Old sailors' bar with decades of stickers on the walls.,3,site
+274,Jesuit Cultural Centre,31.214,29.933,Alexandria - Cleopatra,entertainment,"Cultural centre with film screenings, concerts and art workshops.",2,site
+275,Bibliotheca Alexandrina,31.2089,29.9092,Alexandria - Shatby,landmark,Modern library and cultural centre with museums and a planetarium.,5,site
+276,Alexandria Corniche,31.215,29.92,Alexandria - Corniche,landmark,"Long seafront promenade along the Eastern Harbour, perfect for sunset walks.",5,site
+277,Stanley Bridge,31.235,29.95,Alexandria - Stanley,landmark,"Iconic Corniche bridge with towers, best seen at night.",4,site
+278,Unknown Soldier Memorial,31.201,29.895,Alexandria - Mansheya,landmark,Monument on Mansheya Square facing the Eastern Harbour.,3,site
+279,Cecil Hotel,31.2015,29.9012,Alexandria - Raml Station,landmark,Historic 1929 hotel on Saad Zaghloul Square.,3,site
+280,Citadel of Qaitbay,31.214,29.8856,Alexandria - Qaitbay,historical site,15th-century seafront fortress on the site of the ancient lighthouse.,5,site
+281,Catacombs of Kom el Shoqafa,31.1784,29.893,Alexandria - Karmouz,historical site,Underground Roman-era tombs mixing Egyptian and Greek art.,4,site
+282,Pompey's Pillar,31.1825,29.8964,Alexandria - Karmouz,historical site,Giant Roman granite column on the ruins of the Serapeum.,3,site
+283,Roman Amphitheatre of Kom el-Dikka,31.1945,29.904,Alexandria - Downtown,historical site,The only Roman amphitheatre found in Egypt.,3,site
+284,Alexandria National Museum,31.201,29.9133,Alexandria - Downtown,museum,Palace museum showing Alexandria's history from pharaonic to modern times.,3,site
+285,Royal Jewelry Museum,31.238,29.959,Alexandria - Zizinia,museum,Palace museum displaying the jewels of Egypt's royal family.,3,site
+286,Graeco-Roman Museum,31.198,29.906,Alexandria - Downtown,museum,Reopened museum of Greek and Roman Alexandria.,3,site
+287,Cavafy Museum,31.1975,29.9045,Alexandria - Downtown,museum,Apartment of the Greek poet Constantine Cavafy.,2,site
+288,Mahmoud Said Museum,31.2496,29.9748,Alexandria - Gianaclis,museum,Villa of the pioneer Egyptian painter Mahmoud Said.,2,site
+289,Abu al-Abbas al-Mursi Mosque,31.2058,29.882,Alexandria - Bahary,religious site,Elegant white mosque near the harbour.,3,site
+290,Al-Qaed Ibrahim Mosque,31.204,29.907,Alexandria - Raml Station,religious site,Landmark mosque famous for its Ramadan prayers.,4,site
+291,Eliyahu Hanavi Synagogue,31.1985,29.9015,Alexandria - Downtown,religious site,Restored grand 19th-century synagogue.,3,site
+292,Azza Ice Cream,31.2085,29.886,Alexandria - Anfoushi,dessert,"Legendary Alexandrian ice cream parlour by the Corniche, famous for mastic, mango and milk flavours.",5,area
+293,El Sheikh Wafik,31.207,29.885,Alexandria - Bahary,dessert,Historic Bahary dessert shop for roz bel laban with ice cream and om ali.,4,area
+294,Fresco - Fouad St,31.1976,29.9048,Alexandria - Downtown,dessert,Gelato and chocolate dessert shop with waffles and Italian coffee.,3,area
+295,Mecca Juice,31.219,29.944,Alexandria - Sidi Gaber,cafe,Popular juice bar behind Sidi Gaber station.,4,area
+296,Shakespeare Cafe,31.23,29.956,Alexandria - Roushdy,cafe,Cosy Roushdy cafe with outdoor seating and relaxing music.,3,area
+297,Brew & Chew,31.2295,29.9565,Alexandria - Roushdy,cafe,Coffee shop in Deeb Mall known for cappuccino and a friendly vibe.,3,area
+298,Deeb Mall,31.2293,29.9563,Alexandria - Roushdy,mall,Small mall on Syria Street with cafes and shops.,2,area
+299,Bianki Beach,31.099,29.78,Alexandria - Agami,beach,Popular Agami beach with clear water and cafes.,3,site
+300,Fatatri Dahab - Sporting,31.22,29.933,Alexandria - Sporting,restaurant,Famous feteer pie shop with sweet and savoury Egyptian pies.,3,area
+301,Sultan Ayub - San Stefano,31.2451,29.9688,Alexandria - San Stefano,restaurant,Turkish restaurant in San Stefano Grand Plaza.,2,area
+302,San Stefano Cinema,31.2449,29.9691,Alexandria - San Stefano,entertainment,Multiplex cinema inside San Stefano Grand Plaza.,3,site
+303,Alexandria Center of Arts,31.2,29.911,Alexandria - Downtown,entertainment,"Arts centre on El Horreya Road with exhibitions, concerts and workshops.",3,site
+304,Arabiata - Smouha,31.213,29.946,Alexandria - Smouha,restaurant,Ful and falafel chain branch for a cheap Egyptian breakfast.,3,area
+305,Sidi Bishr Mosque,31.263,29.988,Alexandria - Sidi Bishr,religious site,Neighbourhood landmark mosque in Sidi Bishr.,2,site
+306,El Alamein War Museum,30.836,28.946,El Alamein,museum,Museum of the WWII North Africa campaign with tanks and weapons on display.,3,site
+307,Marina El Alamein Beach,30.825,28.98,North Coast - Marina,beach,"Summer resort beach with white sand, turquoise water and lively nightlife.",4,site
+308,Sidi Abdel Rahman Beach,30.964,28.74,North Coast,beach,Wide bay of powder-white sand and very clear turquoise Mediterranean water.,4,site
+309,Ras El Hekma Beach,31.216,27.866,North Coast - Ras El Hekma,beach,Quiet headland beaches with crystal-clear water and white sand.,3,site
+310,Agiba Beach,31.402,27.02,Marsa Matrouh,beach,Small cove beach beneath cliffs with very clear turquoise water.,4,site
+311,Cleopatra Beach,31.38,27.12,Marsa Matrouh,beach,Rocky beach with the natural pool known as Cleopatra's Bath.,3,site
+312,Blue Hole,28.5719,34.5373,Dahab,dive site,World-famous deep sinkhole on the reef for snorkelling and freediving.,5,site
+313,Lighthouse Reef,28.5005,34.5185,Dahab,dive site,Easy shore dive and snorkel spot along the Dahab promenade.,3,site
+314,Dahab Lagoon,28.472,34.492,Dahab,beach,"Shallow sandy lagoon, a top spot for windsurfing and kitesurfing.",4,site
+315,Eel Garden,28.513,34.517,Dahab,beach,Relaxed beach and reef with garden eels in the sandy shallows.,3,site
+316,Ras Abu Galum,28.617,34.552,Dahab,nature,"Protected Bedouin coastline reached on foot, camel or boat, with reefs and huts.",4,site
+317,Ralph's German Bakery,28.496,34.517,Dahab,cafe,"Beloved Dahab bakery-cafe for coffee, pastries and breakfast by the sea.",3,area
+318,Ras Mohammed National Park,27.733,34.254,Sharm El Sheikh,nature,"Marine park at Sinai's tip with world-class reefs, mangroves and beaches.",5,site
+319,Naama Bay,27.914,34.33,Sharm El Sheikh,beach,"Sheltered bay with a sandy beach, promenade, cafes and dive centres.",4,site
+320,Shark's Bay,27.965,34.417,Sharm El Sheikh,beach,Beach with a reef drop-off right from the shore for snorkelling.,3,site
+321,Sharm Old Market,27.864,34.293,Sharm El Sheikh,market,"Old town souq with spices, lanterns, shisha cafes and seafood restaurants.",3,site
+322,Mount Sinai,28.5394,33.975,Saint Catherine,nature,Sacred mountain climbed at night for a famous sunrise over the Sinai peaks.,5,site
+323,Saint Catherine's Monastery,28.5559,33.976,Saint Catherine,religious site,6th-century Orthodox monastery at the foot of Mount Sinai with a famous library.,4,site
+324,Coloured Canyon,29.09,34.44,Nuweiba,nature,"Narrow canyon with red, yellow and purple sandstone walls for hiking.",4,site
+325,Nuweiba Beach,29.033,34.665,Nuweiba,beach,Quiet Gulf of Aqaba beach with Bedouin camps and views of Saudi mountains.,3,site
+326,Ras Shitan,29.16,34.7,Nuweiba,beach,Laid-back beach of bamboo huts and camps with good snorkelling reefs.,3,site
+327,Pharaoh's Island,29.464,34.855,Taba,historical site,Small island in the Gulf of Aqaba topped by Salah El-Din's crusader-era citadel.,3,site
+328,Ras Sudr Beach,29.59,32.71,Ras Sudr,beach,Windy beach on the Gulf of Suez known for kitesurfing.,3,site
+329,Ain Sokhna Beach,29.6,32.34,Ain Sokhna,beach,"Red Sea beach closest to Cairo, popular for weekend escapes.",4,site
+330,Hurghada Marina,27.228,33.846,Hurghada,landmark,"Waterfront promenade with yachts, cafes and restaurants.",3,site
+331,Giftun Island,27.2,33.95,Hurghada,beach,"Protected island with white beaches and coral reefs, reached by boat.",4,site
+332,Mahmya Beach,27.195,33.964,Hurghada,beach,Eco beach on Giftun Island with shallow turquoise water and shade huts.,4,site
+333,Abu Tig Marina,27.404,33.679,El Gouna,landmark,El Gouna's Italian-style marina with restaurants and bars along the canals.,3,site
+334,Mangroovy Beach,27.419,33.672,El Gouna,beach,Kitesurfing beach with steady wind and a chilled beach bar.,3,site
+335,Soma Bay Beach,26.851,33.985,Soma Bay,beach,"Peninsula beach with reefs, kitesurfing and golf resorts.",3,site
+336,Abu Dabbab Bay,25.336,34.737,Marsa Alam,beach,Sandy bay where you can snorkel with sea turtles and sometimes a dugong.,4,site
+337,Sharm El Luli,24.616,35.11,Marsa Alam - Wadi El Gemal,beach,Postcard lagoon of white sand and turquoise water inside a national park.,4,site
+338,Wadi El Gemal National Park,24.68,35.08,Marsa Alam,nature,"Desert-and-sea protected area with gazelles, mangroves and Bedouin culture.",3,site
+339,Wadi El Rayan Waterfalls,29.196,30.406,Fayoum,nature,"Small desert waterfalls between two lakes, Egypt's only natural waterfall.",4,site
+340,Wadi Al-Hitan,29.27,30.044,Fayoum,nature,UNESCO 'Valley of the Whales' with fossil skeletons of ancient whales in the desert.,4,site
+341,Tunis Village,29.41,30.57,Fayoum,landmark,Village of pottery workshops and mud-brick houses overlooking Lake Qarun.,4,site
+342,Magic Lake,29.15,30.375,Fayoum,nature,Desert lake surrounded by dunes whose colour changes through the day; sandboarding nearby.,3,site
+343,Shali Fortress,29.203,25.519,Siwa,oasis,Ruins of a mud-brick kershef fortress town in the heart of Siwa Oasis.,4,site
+344,Cleopatra's Spring,29.198,25.547,Siwa,oasis,Round natural spring pool among palm groves where visitors swim.,4,site
+345,Siwa Salt Lakes,29.23,25.43,Siwa,oasis,"Turquoise salt pools where you float effortlessly, surrounded by white salt.",5,site
+346,Great Sand Sea Dunes,29.15,25.4,Siwa,nature,"Massive desert dunes for 4x4 safaris, sandboarding and hot springs.",4,site
+347,Fatnas Island,29.204,25.485,Siwa,oasis,Palm-fringed spot by a salt lake known for Siwa's best sunsets.,3,site
+348,Bahariya Oasis,28.35,28.863,Bahariya,oasis,"Oasis of springs and palm gardens, the gateway to the Black and White Deserts.",3,site
+349,Black Desert,28.25,28.92,Bahariya,nature,Desert of volcanic hills dusted with black stones.,3,site
+350,White Desert National Park,27.35,28.16,Farafra,nature,Surreal chalk rock formations; famous for overnight camping under the stars.,5,site
+351,Karnak Temple,25.7188,32.6573,Luxor,historical site,Vast temple complex with the Great Hypostyle Hall's forest of giant columns.,5,site
+352,Luxor Temple,25.6995,32.6391,Luxor,historical site,Riverside temple beautifully lit at night in the centre of Luxor.,5,site
+353,Valley of the Kings,25.7402,32.6014,Luxor - West Bank,historical site,"Royal burial valley with painted tombs, including Tutankhamun's.",5,site
+354,Temple of Hatshepsut,25.738,32.6065,Luxor - West Bank,historical site,Terraced mortuary temple of the female pharaoh at Deir el-Bahari.,5,site
+355,Luxor Museum,25.7076,32.644,Luxor,museum,"Small, beautifully displayed museum of Theban statues and treasures.",4,site
+356,Avenue of Sphinxes,25.709,32.645,Luxor,landmark,Restored sphinx-lined processional road linking Karnak and Luxor temples.,4,site
+357,Philae Temple,24.0254,32.8844,Aswan,historical site,"Island temple of Isis reached by boat, with a night sound-and-light show.",5,site
+358,Abu Simbel,22.3372,31.6258,Abu Simbel,historical site,"Ramses II's giant rock-cut temples, relocated to save them from Lake Nasser.",5,site
+359,Nubian Museum,24.079,32.888,Aswan,museum,Award-winning museum of Nubian history and culture.,4,site
+360,Gharb Soheil Nubian Village,24.144,32.87,Aswan,landmark,Colourful Nubian village on the Nile with painted houses and guesthouses.,5,site
+361,Aswan Souq,24.09,32.899,Aswan,market,"Lively market street for spices, hibiscus, baskets and Nubian crafts.",3,site
+362,Old Cataract Terrace,24.082,32.888,Aswan,cafe,Historic hotel terrace famous for afternoon tea above the Nile cataract.,4,area
