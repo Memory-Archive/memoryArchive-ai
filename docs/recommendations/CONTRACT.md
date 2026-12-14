@@ -1,4 +1,4 @@
-# Recommendation endpoint contract (DAW-95 part 1)
+# Recommendation endpoint contract 
 
 Backend (DAW-101) ⇄ AI service. Internal only: the app never calls this.
 
